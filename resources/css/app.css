@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/* Layar pendek (zoom besar / monitor 720p): elemen dibuat ringkas supaya halaman packing tetap muat tanpa scroll. */
+@custom-variant short (@media (max-height: 800px));
+
+@theme {
+    --font-sans: var(--font-montserrat), 'Montserrat', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Cascadia Mono', 'Consolas', ui-monospace, monospace;
+
+    --color-ink: #0a0e13;
+    --color-panel: #121922;
+    --color-panel-2: #18212c;
+    --color-line: #263243;
+    --color-muted: #8595a8;
+    --color-scan: #f5b301;
+    --color-ok: #16a34a;
+    --color-ng: #dc2626;
+}
+
+@utility panel {
+    @apply rounded-lg border border-line bg-panel;
+}
+
+@utility panel-title {
+    @apply flex items-center justify-between border-b border-line px-4 py-2 text-[11px] font-semibold tracking-[0.18em] text-muted uppercase;
+}
+
+@utility field-label {
+    @apply mb-1 block text-xs font-semibold tracking-wider text-muted uppercase;
+}
+
+@utility input {
+    @apply w-full rounded-md border border-line bg-ink px-3 py-2 text-slate-100 placeholder:text-slate-600 focus:border-scan focus:ring-2 focus:ring-scan/30 focus:outline-none;
+}
+
+@utility btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+@utility btn-primary {
+    @apply btn bg-scan text-ink hover:bg-amber-400;
+}
+
+@utility btn-ghost {
+    @apply btn border border-line bg-panel-2 text-slate-200 hover:border-slate-500 hover:bg-slate-800;
+}
+
+@utility btn-danger {
+    @apply btn bg-ng text-white hover:bg-red-500;
+}
+
+@utility table-grid {
+    @apply w-full border-collapse text-sm;
+
+    & th {
+        @apply border border-line bg-panel-2 px-3 py-2 text-left text-[11px] font-semibold tracking-wider text-muted uppercase;
+    }
+
+    & td {
+        @apply border border-line px-3 py-2;
+    }
+}
+
+@utility badge {
+    @apply inline-flex items-center rounded px-2 py-0.5 text-[11px] font-bold tracking-wide uppercase;
+}
+
+.status-ok {
+    @apply bg-ok/15 text-green-400;
+}
+
+.status-mismatch {
+    @apply bg-ng/20 text-red-400;
+}
+
+.status-unregistered {
+    @apply bg-amber-500/15 text-amber-400;
+}
+
+.status-duplicate {
+    @apply bg-violet-500/15 text-violet-300;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.25;
+    }
+}
+
+.animate-blink {
+    animation: blink 0.8s steps(2, start) infinite;
+}
+
+/* Sidebar admin yang diciutkan: hanya ikon (status disimpan di localStorage). */
+[data-sidebar-collapsed] .sidebar {
+    width: 4.25rem;
+}
+
+[data-sidebar-collapsed] .sidebar .sidebar-text {
+    display: none;
+}
+
+[data-sidebar-collapsed] .sidebar .sidebar-divider {
+    display: block;
+}
+
+[data-sidebar-collapsed] .sidebar .sidebar-toggle-icon {
+    transform: rotate(180deg);
+}

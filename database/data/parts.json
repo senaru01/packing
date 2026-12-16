@@ -1,0 +1,2762 @@
+[
+ {
+  "part_no": "44645-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "44645-BZ020",
+  "qty_per_box": 1000,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0029",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "44645-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "44645-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "44645-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "44645-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "51783-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "PANEL, STEP, FR RH",
+  "unique_no": "-",
+  "label_pattern": "51783-BZ040",
+  "qty_per_box": 10,
+  "box_type": "113-A",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0030",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "51783-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "113-A",
+    "qty": 1,
+    "image": "51783-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51783-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51783-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "51784-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "PANEL, STEP, FR LH",
+  "unique_no": "-",
+  "label_pattern": "51784-BZ040",
+  "qty_per_box": 10,
+  "box_type": "113-A",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "G0102",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "51784-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "113-A",
+    "qty": 1,
+    "image": "51784-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51784-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51784-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "53331-BZ050",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE HOOD HINGE MOUNTING",
+  "unique_no": "-",
+  "label_pattern": "53331-BZ050",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "J0251",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "53331-BZ050-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "TN-6",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "53331-BZ050-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "53331-BZ050-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "53331-BZ050-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57509-BZ030",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT S/A, FR FLOOR, CTR",
+  "unique_no": "-",
+  "label_pattern": "57509-BZ030",
+  "qty_per_box": 10,
+  "box_type": "114",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "J0256",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57509-BZ030-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "114",
+    "qty": 1,
+    "image": "57509-BZ030-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57509-BZ030-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57509-BZ030-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57639-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, RR FLOOR SIDE, NO.1",
+  "unique_no": "-",
+  "label_pattern": "57639-BZ040",
+  "qty_per_box": 50,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0008",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57639-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "57639-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57639-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57639-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57683-BZ050",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, FUEL TANK MOUNTING NO.1",
+  "unique_no": "-",
+  "label_pattern": "57683-BZ050",
+  "qty_per_box": 25,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0017",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57683-BZ050-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "57683-BZ050-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57683-BZ050-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57683-BZ050-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "58117-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, FR FLOOR SIDE, RH",
+  "unique_no": "-",
+  "label_pattern": "58117-BZ020",
+  "qty_per_box": 30,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "58117-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "58117-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58117-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58117-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "58118-BZ050",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, FR FLOOR SIDE, LH",
+  "unique_no": "-",
+  "label_pattern": "58118-BZ050",
+  "qty_per_box": 30,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0067",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "58118-BZ050-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "58118-BZ050-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58118-BZ050-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58118-BZ050-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "58396-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET WIRE HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "58396-BZ040",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "W0069",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "58396-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "58396-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58396-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "58396-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61237-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCE SEAT BELT ANC TO RF SI RL RH",
+  "unique_no": "-",
+  "label_pattern": "61237-BZ020",
+  "qty_per_box": 30,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0070",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61237-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "61237-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61237-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61237-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61238-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCE SEAT BELT ANC TO RF SI RL LH",
+  "unique_no": "-",
+  "label_pattern": "61238-BZ020",
+  "qty_per_box": 30,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0071",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61238-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "61238-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61238-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61238-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65080-BZ012",
+  "adm_code": "-00-KZ",
+  "part_name": "HANDLE ASSY SIDE GATE LATCH RH",
+  "unique_no": "-",
+  "label_pattern": "65080-BZ012",
+  "qty_per_box": 20,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0084",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SEBELUM PACKING",
+  "tag_count": 0,
+  "illustration": "65080-BZ012-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "65080-BZ012-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "65080-BZ012-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "65080-BZ012-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65090-BZ012",
+  "adm_code": "-00-KZ",
+  "part_name": "HANDLE ASSY SIDE GATE LATCH LH",
+  "unique_no": "-",
+  "label_pattern": "65090-BZ012",
+  "qty_per_box": 20,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "Z0098",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "65090-BZ012-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "65090-BZ012-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "65090-BZ012-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "65090-BZ012-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65204-BZ023",
+  "adm_code": "-00-KZ",
+  "part_name": "POST SUB ASSY SIDE GATE RH",
+  "unique_no": "-",
+  "label_pattern": "65204-BZ023",
+  "qty_per_box": 5,
+  "box_type": "114",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "Z0099",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "65204-BZ023-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "114",
+    "qty": 1,
+    "image": "65204-BZ023-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65204-BZ023-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65204-BZ023-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65205-BZ023",
+  "adm_code": "-00-KZ",
+  "part_name": "POST SUB ASSY SIDE GATE LH",
+  "unique_no": "-",
+  "label_pattern": "65205-BZ023",
+  "qty_per_box": 5,
+  "box_type": "114",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "Z0101",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "65205-BZ023-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "114",
+    "qty": 1,
+    "image": "65205-BZ023-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65205-BZ023-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65205-BZ023-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65301-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "PANEL SUB ASSY FLOOR FR CORNER RH",
+  "unique_no": "-",
+  "label_pattern": "65301-BZ010",
+  "qty_per_box": 10,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "G0111",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "65301-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "65301-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65301-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65301-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65302-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "PANEL SUB ASSY FLOOR FR CORNER LH",
+  "unique_no": "-",
+  "label_pattern": "65302-BZ010",
+  "qty_per_box": 10,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0115",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "65302-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "65302-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65302-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65302-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65507-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "SUPPORT SUB ASSY CORNER RH",
+  "unique_no": "-",
+  "label_pattern": "65507-BZ040",
+  "qty_per_box": 5,
+  "box_type": "113-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "G0120",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "65507-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "113-AF",
+    "qty": 1,
+    "image": "65507-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65507-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65507-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "65508-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "SUPPORT SUB ASSY CORNER LH",
+  "unique_no": "-",
+  "label_pattern": "65508-BZ040",
+  "qty_per_box": 5,
+  "box_type": "113-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "G0121",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "65508-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "113-AF",
+    "qty": 1,
+    "image": "65508-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65508-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "65508-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66130-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "SUPPORT SUB ASSY SIDE GATE RH",
+  "unique_no": "-",
+  "label_pattern": "66130-BZ010",
+  "qty_per_box": 20,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "Z0122",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "66130-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "66130-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66130-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66130-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66140-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "SUPPORT ASSY SIDE GATE LH",
+  "unique_no": "-",
+  "label_pattern": "66140-BZ010",
+  "qty_per_box": 20,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "Z0123",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "66140-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "66140-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66140-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66140-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66171-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "HOLDER TAIL GATE LATCH HANDLE RH",
+  "unique_no": "-",
+  "label_pattern": "66171-BZ010",
+  "qty_per_box": 100,
+  "box_type": "111-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "T0124",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "66171-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111-AF",
+    "qty": 1,
+    "image": "66171-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66171-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66171-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66172-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "HOLDER TAIL GATE LATCH HANDLE LH",
+  "unique_no": "-",
+  "label_pattern": "66172-BZ010",
+  "qty_per_box": 100,
+  "box_type": "111-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "Z0127",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "66172-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111-AF",
+    "qty": 1,
+    "image": "66172-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66172-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66172-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66221-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE RR FENDER RR RH",
+  "unique_no": "-",
+  "label_pattern": "66221-BZ020",
+  "qty_per_box": 12,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0132",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "66221-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "66221-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66221-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66221-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66222-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE RR FENDER RR LH",
+  "unique_no": "-",
+  "label_pattern": "66222-BZ020",
+  "qty_per_box": 12,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0134",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "66222-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "66222-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66222-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66222-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66223-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE RR FENDER FR RH",
+  "unique_no": "-",
+  "label_pattern": "66223-BZ020",
+  "qty_per_box": 12,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0138",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "66223-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "66223-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66223-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66223-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66224-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE RR FENDER FR LH",
+  "unique_no": "-",
+  "label_pattern": "66224-BZ020",
+  "qty_per_box": 12,
+  "box_type": "112-AF",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0139",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "66224-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "112-AF",
+    "qty": 1,
+    "image": "66224-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66224-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "66224-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66264-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "HANDLE TAIL GATE LATCH RH",
+  "unique_no": "-",
+  "label_pattern": "66264-BZ020",
+  "qty_per_box": 50,
+  "box_type": "111-A",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0140",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "66264-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111-A",
+    "qty": 1,
+    "image": "66264-BZ020-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66264-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66264-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "66265-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "HANDLE TAIL GATE LATCH LH",
+  "unique_no": "-",
+  "label_pattern": "66265-BZ020",
+  "qty_per_box": 50,
+  "box_type": "111-A",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0221",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "66265-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111-A",
+    "qty": 1,
+    "image": "66265-BZ020-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66265-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "66265-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "67053-BZ030",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCE SUB ASSY FR DOOR INS",
+  "unique_no": "-",
+  "label_pattern": "67053-BZ030",
+  "qty_per_box": 20,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "T0223",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "67053-BZ030-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "67053-BZ030-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "67053-BZ030-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "67053-BZ030-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZ570",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZ570",
+  "qty_per_box": 20,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0238",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZ570-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZ570-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Foam Sheet",
+    "packing_type": null,
+    "qty": 2,
+    "image": "82715-BZ570-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Layer Karton",
+    "packing_type": null,
+    "qty": 2,
+    "image": "82715-BZ570-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZ620",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZ620",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0029",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZ620-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZ620-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ620-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ620-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZG70",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZG70",
+  "qty_per_box": 30,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "W0030",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZG70-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZG70-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG70-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG70-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZG80",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZG80",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "G0102",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZG80-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZG80-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG80-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG80-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZJ20",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZJ20",
+  "qty_per_box": 80,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0017",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZJ20-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZJ20-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZJ20-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZJ20-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZJ30",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZJ30",
+  "qty_per_box": 100,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0026",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZJ30-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZJ30-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZJ30-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZJ30-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "89237-BZ070",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, COMPUTER UNIT",
+  "unique_no": "-",
+  "label_pattern": "89237-BZ070",
+  "qty_per_box": 25,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "89237-BZ070-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "89237-BZ070-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "89237-BZ070-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "89237-BZ070-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-20016",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "9004A-20016",
+  "qty_per_box": 400,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 240,
+  "unique_step": "P0200",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-20016-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-20016-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20016-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20016-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-46128",
+  "adm_code": "-00-KZ",
+  "part_name": "HOSE CLAMO \u00d8 71",
+  "unique_no": "-",
+  "label_pattern": "9004A-46128",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0196",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-46128-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-46128-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-46128-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-46128-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZ820",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZ820",
+  "qty_per_box": 100,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0205",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZ820-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZ820-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ820-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ820-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "52671-BZ060",
+  "adm_code": "-00-KZ",
+  "part_name": "EXTENSION, FR BUMPER ARM",
+  "unique_no": "-",
+  "label_pattern": "52671-BZ060",
+  "qty_per_box": 200,
+  "box_type": "111",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0203",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "52671-BZ060-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "52671-BZ060-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Poly Bag",
+    "packing_type": null,
+    "qty": 1,
+    "image": "52671-BZ060-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": 1,
+    "image": "52671-BZ060-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57193-BZ060",
+  "adm_code": "-00-KZ",
+  "part_name": "BLOCK, FR CROSSMEMBER, NO.1",
+  "unique_no": "-",
+  "label_pattern": "57193-BZ060",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 240,
+  "unique_step": "P0005",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57193-BZ060-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Karton",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "57193-BZ060-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik 3B",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57193-BZ060-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": 1,
+    "image": "57193-BZ060-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "32113-BZ070",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE, CENTERING",
+  "unique_no": "-",
+  "label_pattern": "32113-BZ070",
+  "qty_per_box": 120,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0008",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "32113-BZ070-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "32113-BZ070-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "32113-BZ070-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Partisi",
+    "packing_type": null,
+    "qty": 2,
+    "image": "32113-BZ070-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZG60",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZG60",
+  "qty_per_box": 70,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0240",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZG60-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "82715-BZG60-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG60-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG60-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "46464-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "PLATE, CABLE CLAMP SUPPORT",
+  "unique_no": "-",
+  "label_pattern": "46464-BZ010",
+  "qty_per_box": 100,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "J0262",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "46464-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "46464-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "46464-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "46464-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "68725-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER, DOOR HINGE FEMALE STOPPER SPRING",
+  "unique_no": "-",
+  "label_pattern": "68725-BZ010",
+  "qty_per_box": 400,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0239",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "68725-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "68725-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "68725-BZ010-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "68725-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "68725-BZ021",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER, DOOR HINGE FEMALE STOPPER SPRING",
+  "unique_no": "-",
+  "label_pattern": "68725-BZ021",
+  "qty_per_box": 400,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0241",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "68725-BZ021-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "68725-BZ021-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "68725-BZ021-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "68725-BZ021-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "69418-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "SHIM, SLIDE DOOR DOWN STOP MALE",
+  "unique_no": "-",
+  "label_pattern": "69418-BZ020",
+  "qty_per_box": 300,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0023",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "69418-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "69418-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ020-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "69418-BZ030",
+  "adm_code": "-00-KZ",
+  "part_name": "SHIM, SLIDE DOOR DOWN STOP MALE",
+  "unique_no": "-",
+  "label_pattern": "69418-BZ030",
+  "qty_per_box": 300,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "J0266",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "69418-BZ030-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "69418-BZ030-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ030-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ030-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "69418-BZ040",
+  "adm_code": "-00-KZ",
+  "part_name": "SHIM, SLIDE DOOR DOWN STOP MALE",
+  "unique_no": "-",
+  "label_pattern": "69418-BZ040",
+  "qty_per_box": 300,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "J0265",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "69418-BZ040-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "69418-BZ040-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ040-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ040-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "69418-BZ050",
+  "adm_code": "-00-KZ",
+  "part_name": "SHIM, SLIDE DOOR DOWN STOP MALE",
+  "unique_no": "-",
+  "label_pattern": "69418-BZ050",
+  "qty_per_box": 300,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0228",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "69418-BZ050-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "69418-BZ050-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ050-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "69418-BZ050-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "81124-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "SPACER",
+  "unique_no": "-",
+  "label_pattern": "81124-BZ010",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0229",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "81124-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "81124-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "81124-BZ010-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "81124-BZ010-D.jpeg"
+   }
+  ]
+ },
+ {
+  "part_no": "81124-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "SPACER",
+  "unique_no": "-",
+  "label_pattern": "81124-BZ020",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0017",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "81124-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "81124-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "81124-BZ020-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "81124-BZ020-D.jpeg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZ850",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZ850",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "J0259",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZ850-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZ850-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ850-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZ850-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "82715-BZG90",
+  "adm_code": "-00-KZ",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZG90",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "P0008",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "82715-BZG90-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "82715-BZG90-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG90-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "82715-BZG90-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-20017",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "9004A-20017",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0241",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-20017-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-20017-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20017-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20017-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-20018",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "9004A-20018",
+  "qty_per_box": 1800,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0239",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-20018-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-20018-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20018-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20018-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-20044",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "9004A-20044",
+  "qty_per_box": 200,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "J0258",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-20044-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-20044-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20044-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20044-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "9004A-20074",
+  "adm_code": "-00-KZ",
+  "part_name": "WASHER PLATE",
+  "unique_no": "-",
+  "label_pattern": "9004A-20074",
+  "qty_per_box": 2000,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 180,
+  "unique_step": "P0027",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "9004A-20074-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "9004A-20074-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20074-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "9004A-20074-D.jpeg"
+   }
+  ]
+ },
+ {
+  "part_no": "67361-BZ030",
+  "adm_code": "-00-KZ",
+  "part_name": "RETAINER, BACK DOOR HINGE",
+  "unique_no": "-",
+  "label_pattern": "67361-BZ030",
+  "qty_per_box": 100,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 120,
+  "unique_step": "J0250",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "67361-BZ030-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "67361-BZ030-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "67361-BZ030-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "67361-BZ030-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61673-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, QTR WHEEL HOUSE, INN RH",
+  "unique_no": "-",
+  "label_pattern": "61673-BZ010",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61673-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "61673-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61673-BZ010-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61673-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61674-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, QTR WHEEL HOUSE, INN LH",
+  "unique_no": "-",
+  "label_pattern": "61674-BZ010",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0193",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61674-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "61674-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61674-BZ010-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61674-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57433-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, STEP PANEL, LWR RH",
+  "unique_no": "-",
+  "label_pattern": "57433-BZ020",
+  "qty_per_box": 30,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0023",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57433-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "57433-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57433-BZ020-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57433-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "57434-BZ020",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCEMENT, STEP PANEL, LWR LH",
+  "unique_no": "-",
+  "label_pattern": "57434-BZ020",
+  "qty_per_box": 30,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "J0265",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "57434-BZ020-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "57434-BZ020-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57434-BZ020-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "57434-BZ020-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61237-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCE, SEAT BELT ANC TO RF SI RL, RH",
+  "unique_no": "-",
+  "label_pattern": "61237-BZ010",
+  "qty_per_box": 40,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0242",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61237-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "61237-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61237-BZ010-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61237-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "61238-BZ010",
+  "adm_code": "-00-KZ",
+  "part_name": "REINFORCE, SEAT BELT ANC TO RF SI RL, LH",
+  "unique_no": "-",
+  "label_pattern": "61238-BZ010",
+  "qty_per_box": 40,
+  "box_type": "OC-13D",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "J0263",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "61238-BZ010-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "OC-13D",
+    "qty": 1,
+    "image": "61238-BZ010-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61238-BZ010-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "61238-BZ010-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "51991-BZ030",
+  "adm_code": "-00-KZ",
+  "part_name": "BUSH, PINTLE HOOK, FR",
+  "unique_no": "-",
+  "label_pattern": "51991-BZ030",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "P0228",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "51991-BZ030-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "51991-BZ030-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik Anti Rust",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51991-BZ030-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "Silica Gel",
+    "packing_type": null,
+    "qty": 1,
+    "image": "51991-BZ030-D.jpg"
+   }
+  ]
+ },
+ {
+  "part_no": "90460-T0017",
+  "adm_code": "-00-KZ",
+  "part_name": "CLAMP, HOUSE",
+  "unique_no": "-",
+  "label_pattern": "90460-T0017",
+  "qty_per_box": 50,
+  "box_type": "TN-6",
+  "customer": "PT ADM",
+  "cycle_time_seconds": 60,
+  "unique_step": "J0247",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "90460-T0017-A.jpg",
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Polly Box",
+    "packing_type": "TN-6",
+    "qty": 1,
+    "image": "90460-T0017-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "90460-T0017-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "90460-T0017-D.jpg"
+   }
+  ]
+ }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "kanban_code": null,
+    "part_no": "51035-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10502.0,
+    "weight_min": 10396.98,
+    "weight_max": 10607.02,
+    "weight_per_pcs": 350.067,
+    "image": "parts/timbangan/51035-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "51036-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10508.0,
+    "weight_min": 10402.92,
+    "weight_max": 10613.08,
+    "weight_per_pcs": 350.267,
+    "image": "parts/timbangan/51036-KK010.jpg"
+  },
+  {
+    "kanban_code": "53257350300062",
+    "part_no": "53257-35030",
+    "qty_per_box": 150,
+    "weight_per_box": 2450.0,
+    "weight_min": 2445.1,
+    "weight_max": 2454.9,
+    "weight_per_pcs": 16.333,
+    "image": null
+  },
+  {
+    "kanban_code": "53741KK0100062",
+    "part_no": "53741-KK010",
+    "qty_per_box": 100,
+    "weight_per_box": 3470.0,
+    "weight_min": 3459.59,
+    "weight_max": 3480.41,
+    "weight_per_pcs": 34.7,
+    "image": "parts/timbangan/75.53741-KK010.jpg"
+  },
+  {
+    "kanban_code": "53742KK0100062",
+    "part_no": "53742-KK010",
+    "qty_per_box": 100,
+    "weight_per_box": 3468.0,
+    "weight_min": 3457.6,
+    "weight_max": 3478.4,
+    "weight_per_pcs": 34.68,
+    "image": "parts/timbangan/76.53742-KK010.jpg"
+  },
+  {
+    "kanban_code": "537510K0100062",
+    "part_no": "53751-0K010",
+    "qty_per_box": 100,
+    "weight_per_box": 2540.0,
+    "weight_min": 2532.38,
+    "weight_max": 2547.62,
+    "weight_per_pcs": 25.4,
+    "image": null
+  },
+  {
+    "kanban_code": "537550K0100062",
+    "part_no": "53755-0K010",
+    "qty_per_box": 30,
+    "weight_per_box": 5450.0,
+    "weight_min": 5395.5,
+    "weight_max": 5504.5,
+    "weight_per_pcs": 181.667,
+    "image": null
+  },
+  {
+    "kanban_code": "55124KK0100062",
+    "part_no": "55124-KK010",
+    "qty_per_box": 80,
+    "weight_per_box": 4896.0,
+    "weight_min": 4877.64,
+    "weight_max": 4914.36,
+    "weight_per_pcs": 61.2,
+    "image": "parts/timbangan/77.55124-KK010.jpg"
+  },
+  {
+    "kanban_code": "55124KK0200062",
+    "part_no": "55124-KK020",
+    "qty_per_box": 80,
+    "weight_per_box": 4914.0,
+    "weight_min": 4895.57,
+    "weight_max": 4932.43,
+    "weight_per_pcs": 61.425,
+    "image": "parts/timbangan/78.55124-KK020.jpg"
+  },
+  {
+    "kanban_code": "55125KK0100062",
+    "part_no": "55125-KK010",
+    "qty_per_box": 60,
+    "weight_per_box": 4080.0,
+    "weight_min": 4059.6,
+    "weight_max": 4100.4,
+    "weight_per_pcs": 68.0,
+    "image": "parts/timbangan/79.55125-KK010.jpg"
+  },
+  {
+    "kanban_code": "55125KK0200062",
+    "part_no": "55125-KK020",
+    "qty_per_box": 60,
+    "weight_per_box": 4446.0,
+    "weight_min": 4423.77,
+    "weight_max": 4468.23,
+    "weight_per_pcs": 74.1,
+    "image": "parts/timbangan/80.55125-KK020.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "57535-KK010",
+    "qty_per_box": 100,
+    "weight_per_box": 6808.0,
+    "weight_min": 6787.58,
+    "weight_max": 6828.42,
+    "weight_per_pcs": 68.08,
+    "image": "parts/timbangan/81.57535-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "57536-KK010",
+    "qty_per_box": 100,
+    "weight_per_box": 6832.0,
+    "weight_min": 6811.5,
+    "weight_max": 6852.5,
+    "weight_per_pcs": 68.32,
+    "image": "parts/timbangan/82.57536-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "57696-0K010",
+    "qty_per_box": 80,
+    "weight_per_box": 4602.0,
+    "weight_min": 4584.74,
+    "weight_max": 4619.26,
+    "weight_per_pcs": 57.525,
+    "image": "parts/timbangan/83.57696-0K010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "57771-KK010",
+    "qty_per_box": 20,
+    "weight_per_box": 7938.0,
+    "weight_min": 7818.93,
+    "weight_max": 8057.07,
+    "weight_per_pcs": 396.9,
+    "image": "parts/timbangan/57771-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "58352-KK010",
+    "qty_per_box": 200,
+    "weight_per_box": 4304.0,
+    "weight_min": 4297.54,
+    "weight_max": 4310.46,
+    "weight_per_pcs": 21.52,
+    "image": "parts/timbangan/84.58352-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61643-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10912.0,
+    "weight_min": 10802.88,
+    "weight_max": 11021.12,
+    "weight_per_pcs": 363.733,
+    "image": "parts/timbangan/85.61643-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61644-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10942.0,
+    "weight_min": 10832.58,
+    "weight_max": 11051.42,
+    "weight_per_pcs": 364.733,
+    "image": "parts/timbangan/86.61644-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61655-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10474.0,
+    "weight_min": 10369.26,
+    "weight_max": 10578.74,
+    "weight_per_pcs": 349.133,
+    "image": "parts/timbangan/87.61655-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61656-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 10430.0,
+    "weight_min": 10325.7,
+    "weight_max": 10534.3,
+    "weight_per_pcs": 347.667,
+    "image": "parts/timbangan/88.61656-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61657-0K010",
+    "qty_per_box": 100,
+    "weight_per_box": 9088.0,
+    "weight_min": 9060.74,
+    "weight_max": 9115.26,
+    "weight_per_pcs": 90.88,
+    "image": "parts/timbangan/89.61657-0K010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61677-0K010",
+    "qty_per_box": 100,
+    "weight_per_box": 9698.0,
+    "weight_min": 9668.91,
+    "weight_max": 9727.09,
+    "weight_per_pcs": 96.98,
+    "image": "parts/timbangan/90.61677-0K010.jpg"
+  },
+  {
+    "kanban_code": "617610K0300062",
+    "part_no": "61761-0K030",
+    "qty_per_box": 50,
+    "weight_per_box": 5752.0,
+    "weight_min": 5717.49,
+    "weight_max": 5786.51,
+    "weight_per_pcs": 115.04,
+    "image": "parts/timbangan/91.61761-0K030.jpg"
+  },
+  {
+    "kanban_code": "617620K0300062",
+    "part_no": "61762-0K030",
+    "qty_per_box": 50,
+    "weight_per_box": 5116.0,
+    "weight_min": 5085.3,
+    "weight_max": 5146.7,
+    "weight_per_pcs": 102.32,
+    "image": "parts/timbangan/92.61762-0K030.jpg"
+  },
+  {
+    "kanban_code": "617680K0300062",
+    "part_no": "61768-0K030",
+    "qty_per_box": 30,
+    "weight_per_box": 4920.0,
+    "weight_min": 4899.0,
+    "weight_max": 5027.0,
+    "weight_per_pcs": 165.933,
+    "image": "parts/timbangan/93.61768-0K030.jpg"
+  },
+  {
+    "kanban_code": "617690K0300062",
+    "part_no": "61769-0K030",
+    "qty_per_box": 30,
+    "weight_per_box": 4850.0,
+    "weight_min": 4801.5,
+    "weight_max": 4898.5,
+    "weight_per_pcs": 161.667,
+    "image": "parts/timbangan/94.61769-0K030.jpg"
+  },
+  {
+    "kanban_code": "617770K0300062",
+    "part_no": "61777-0K030",
+    "qty_per_box": 160,
+    "weight_per_box": 8532.0,
+    "weight_min": 8516.0,
+    "weight_max": 8548.0,
+    "weight_per_pcs": 53.325,
+    "image": "parts/timbangan/95.61777-0K030.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61958-KK010",
+    "qty_per_box": 40,
+    "weight_per_box": 8216.0,
+    "weight_min": 8154.0,
+    "weight_max": 8278.0,
+    "weight_per_pcs": 205.4,
+    "image": "parts/timbangan/96.61958-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61959-KK010",
+    "qty_per_box": 25,
+    "weight_per_box": 9132.0,
+    "weight_min": 9022.42,
+    "weight_max": 9241.58,
+    "weight_per_pcs": 365.28,
+    "image": "parts/timbangan/97.61959-KK010.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "61969-KK010",
+    "qty_per_box": 30,
+    "weight_per_box": 8216.0,
+    "weight_min": 8133.84,
+    "weight_max": 8298.16,
+    "weight_per_pcs": 273.867,
+    "image": "parts/timbangan/98.61969-KK010.jpg"
+  },
+  {
+    "kanban_code": "631970K0100062",
+    "part_no": "63197-0K010",
+    "qty_per_box": 10,
+    "weight_per_box": 1318.0,
+    "weight_min": 1278.46,
+    "weight_max": 1357.54,
+    "weight_per_pcs": 131.8,
+    "image": "parts/timbangan/99.63197-0K010.jpg"
+  },
+  {
+    "kanban_code": "640150K0100062",
+    "part_no": "64015-0K010",
+    "qty_per_box": 70,
+    "weight_per_box": 10800.0,
+    "weight_min": 10750.0,
+    "weight_max": 10830.0,
+    "weight_per_pcs": 155.629,
+    "image": "parts/timbangan/100.64015-0K010.jpg"
+  },
+  {
+    "kanban_code": "640160K0100062",
+    "part_no": "64016-0K010",
+    "qty_per_box": 70,
+    "weight_per_box": 10800.0,
+    "weight_min": 10750.0,
+    "weight_max": 10830.0,
+    "weight_per_pcs": 155.6,
+    "image": "parts/timbangan/101.64016-0K010.jpg"
+  },
+  {
+    "kanban_code": "671670K0200062",
+    "part_no": "67167-0K020",
+    "qty_per_box": 200,
+    "weight_per_box": 5600.0,
+    "weight_min": 5591.6,
+    "weight_max": 5608.4,
+    "weight_per_pcs": 28.0,
+    "image": "parts/timbangan/102.67167-0K020.jpg"
+  },
+  {
+    "kanban_code": "671680K0200062",
+    "part_no": "67168-0K020",
+    "qty_per_box": 200,
+    "weight_per_box": 5566.0,
+    "weight_min": 5557.65,
+    "weight_max": 5574.35,
+    "weight_per_pcs": 27.83,
+    "image": "parts/timbangan/103.67168-0K020.jpg"
+  },
+  {
+    "kanban_code": "671850D0300062",
+    "part_no": "67185-0D030",
+    "qty_per_box": 250,
+    "weight_per_box": 9600.0,
+    "weight_min": 9590.0,
+    "weight_max": 9630.0,
+    "weight_per_pcs": 38.84,
+    "image": "parts/timbangan/104.67185-0D030.jpg"
+  },
+  {
+    "kanban_code": "671850D0400062",
+    "part_no": "67185-0D040",
+    "qty_per_box": 100,
+    "weight_per_box": 6964.0,
+    "weight_min": 6926.0,
+    "weight_max": 6970.0,
+    "weight_per_pcs": 68.0,
+    "image": "parts/timbangan/105.67185-0D040.jpg"
+  },
+  {
+    "kanban_code": "672880K0210062",
+    "part_no": "67288-0K021",
+    "qty_per_box": 200,
+    "weight_per_box": 4834.0,
+    "weight_min": 4826.75,
+    "weight_max": 4841.25,
+    "weight_per_pcs": 24.17,
+    "image": "parts/timbangan/107.67288-0K021.jpg"
+  },
+  {
+    "kanban_code": "673610K0200062",
+    "part_no": "67361-0K020",
+    "qty_per_box": 300,
+    "weight_per_box": 6484.0,
+    "weight_min": 6477.52,
+    "weight_max": 6490.48,
+    "weight_per_pcs": 21.613,
+    "image": "parts/timbangan/108.67361-0K020.jpg"
+  },
+  {
+    "kanban_code": "673910K0300062",
+    "part_no": "67391-0K030",
+    "qty_per_box": 40,
+    "weight_per_box": 7778.0,
+    "weight_min": 7719.66,
+    "weight_max": 7836.34,
+    "weight_per_pcs": 194.45,
+    "image": "parts/timbangan/109.67391-0K030.jpg"
+  },
+  {
+    "kanban_code": "67441KK0100062",
+    "part_no": "67441-KK010",
+    "qty_per_box": 150,
+    "weight_per_box": 9610.0,
+    "weight_min": 9590.78,
+    "weight_max": 9629.22,
+    "weight_per_pcs": 64.067,
+    "image": "parts/timbangan/110.67441-KK010.jpg"
+  },
+  {
+    "kanban_code": "67442KK0100062",
+    "part_no": "67442-KK010",
+    "qty_per_box": 150,
+    "weight_per_box": 9618.0,
+    "weight_min": 9598.76,
+    "weight_max": 9637.24,
+    "weight_per_pcs": 64.12,
+    "image": "parts/timbangan/111.67442-KK010.jpg"
+  },
+  {
+    "kanban_code": "689810K0300062",
+    "part_no": "68981-0K030",
+    "qty_per_box": 50,
+    "weight_per_box": 7874.0,
+    "weight_min": 7826.76,
+    "weight_max": 7921.24,
+    "weight_per_pcs": 157.48,
+    "image": "parts/timbangan/112.68981-0K030.jpg"
+  },
+  {
+    "kanban_code": "689820K0300062",
+    "part_no": "68982-0K030",
+    "qty_per_box": 50,
+    "weight_per_box": 7898.0,
+    "weight_min": 7850.61,
+    "weight_max": 7945.39,
+    "weight_per_pcs": 157.96,
+    "image": "parts/timbangan/113.68982-0K030.jpg"
+  },
+  {
+    "kanban_code": null,
+    "part_no": "77675-0K010",
+    "qty_per_box": 200,
+    "weight_per_box": 1762.0,
+    "weight_min": 1759.36,
+    "weight_max": 1764.64,
+    "weight_per_pcs": 8.81,
+    "image": "parts/timbangan/115.77675-0K010.jpg"
+  },
+  {
+    "kanban_code": "776750K0100061",
+    "part_no": "77675-0K010",
+    "qty_per_box": 200,
+    "weight_per_box": 1762.0,
+    "weight_min": 1759.36,
+    "weight_max": 1764.64,
+    "weight_per_pcs": 8.81,
+    "image": "parts/timbangan/73.77675-0K010.jpg"
+  },
+  {
+    "kanban_code": "827150K0100022",
+    "part_no": "82715-0K010",
+    "qty_per_box": 200,
+    "weight_per_box": 5436.0,
+    "weight_min": 5427.85,
+    "weight_max": 5444.15,
+    "weight_per_pcs": 27.18,
+    "image": "parts/timbangan/74.82715-0K010.jpg"
+  },
+  {
+    "kanban_code": "827150K17000",
+    "part_no": "82715-0K170",
+    "qty_per_box": 200,
+    "weight_per_box": 4152.0,
+    "weight_min": 4145.77,
+    "weight_max": 4158.23,
+    "weight_per_pcs": 20.76,
+    "image": "parts/timbangan/82715-0K170.jpg"
+  },
+  {
+    "kanban_code": "46521BZ05000",
+    "part_no": "46521-BZ050",
+    "qty_per_box": 50,
+    "weight_per_box": 4800.0,
+    "weight_min": 4771.2,
+    "weight_max": 4828.8,
+    "weight_per_pcs": 96.0,
+    "image": "parts/timbangan/46521-BZ050.jpg"
+  },
+  {
+    "kanban_code": "46522BZ03000",
+    "part_no": "46522-BZ030",
+    "qty_per_box": 50,
+    "weight_per_box": 3000.0,
+    "weight_min": 2982.0,
+    "weight_max": 3018.0,
+    "weight_per_pcs": 60.0,
+    "image": "parts/timbangan/46522-BZ030.jpg"
+  },
+  {
+    "kanban_code": "51989BZ01000",
+    "part_no": "51989-BZ010",
+    "qty_per_box": 50,
+    "weight_per_box": 4400.0,
+    "weight_min": 4373.6,
+    "weight_max": 4426.4,
+    "weight_per_pcs": 88.0,
+    "image": "parts/timbangan/51989-BZ010.jpg"
+  },
+  {
+    "kanban_code": "53415BZ06000",
+    "part_no": "53415-BZ060",
+    "qty_per_box": 50,
+    "weight_per_box": 5200.0,
+    "weight_min": 5168.8,
+    "weight_max": 5231.2,
+    "weight_per_pcs": 104.0,
+    "image": "parts/timbangan/53415-BZ060.jpg"
+  },
+  {
+    "kanban_code": "53416BZ06000",
+    "part_no": "53416-BZ060",
+    "qty_per_box": 50,
+    "weight_per_box": 5200.0,
+    "weight_min": 5168.8,
+    "weight_max": 5231.2,
+    "weight_per_pcs": 104.0,
+    "image": "parts/timbangan/53416-BZ060.jpg"
+  },
+  {
+    "kanban_code": "53751BZ19000",
+    "part_no": "53751-BZ190",
+    "qty_per_box": 200,
+    "weight_per_box": 4000.0,
+    "weight_min": 3994.0,
+    "weight_max": 4006.0,
+    "weight_per_pcs": 20.0,
+    "image": "parts/timbangan/53751-BZ190.jpg"
+  },
+  {
+    "kanban_code": "55132BZ09000",
+    "part_no": "55132-BZ090",
+    "qty_per_box": 50,
+    "weight_per_box": 5500.0,
+    "weight_min": 5467.0,
+    "weight_max": 5533.0,
+    "weight_per_pcs": 110.0,
+    "image": "parts/timbangan/55132-BZ090.jpg"
+  },
+  {
+    "kanban_code": "55733BZ08000",
+    "part_no": "55733-BZ080",
+    "qty_per_box": 50,
+    "weight_per_box": 5200.0,
+    "weight_min": 5168.8,
+    "weight_max": 5231.2,
+    "weight_per_pcs": 104.0,
+    "image": "parts/timbangan/55733-BZ080.jpg"
+  },
+  {
+    "kanban_code": "58325BZ11000",
+    "part_no": "58325-BZ110",
+    "qty_per_box": 30,
+    "weight_per_box": 7020.0,
+    "weight_min": 6949.8,
+    "weight_max": 7090.2,
+    "weight_per_pcs": 234.0,
+    "image": "parts/timbangan/58325-BZ110.jpg"
+  },
+  {
+    "kanban_code": "61715BZ01000",
+    "part_no": "61715-BZ010",
+    "qty_per_box": 100,
+    "weight_per_box": 4250.0,
+    "weight_min": 4240.0,
+    "weight_max": 4260.0,
+    "weight_per_pcs": 44.0,
+    "image": "parts/timbangan/61715-BZ010.jpg"
+  },
+  {
+    "kanban_code": "61716BZ01000",
+    "part_no": "61716-BZ010",
+    "qty_per_box": 50,
+    "weight_per_box": 4600.0,
+    "weight_min": 4572.4,
+    "weight_max": 4627.6,
+    "weight_per_pcs": 92.0,
+    "image": "parts/timbangan/61716-BZ010.jpg"
+  },
+  {
+    "kanban_code": "61768BZ15000",
+    "part_no": "61768-BZ150",
+    "qty_per_box": 50,
+    "weight_per_box": 4900.0,
+    "weight_min": 4870.6,
+    "weight_max": 4929.4,
+    "weight_per_pcs": 98.0,
+    "image": "parts/timbangan/61768-BZ150.jpg"
+  },
+  {
+    "kanban_code": "61769BZ16000",
+    "part_no": "61769-BZ160",
+    "qty_per_box": 50,
+    "weight_per_box": 4900.0,
+    "weight_min": 4870.6,
+    "weight_max": 4929.4,
+    "weight_per_pcs": 98.0,
+    "image": "parts/timbangan/61769-BZ160.jpg"
+  },
+  {
+    "kanban_code": "63185BZ06000",
+    "part_no": "63185-BZ060",
+    "qty_per_box": 300,
+    "weight_per_box": 3600.0,
+    "weight_min": 3596.4,
+    "weight_max": 3603.6,
+    "weight_per_pcs": 12.0,
+    "image": "parts/timbangan/63185-BZ060.jpg"
+  },
+  {
+    "kanban_code": "63186BZ02000",
+    "part_no": "63186-BZ020",
+    "qty_per_box": 300,
+    "weight_per_box": 3600.0,
+    "weight_min": 3596.4,
+    "weight_max": 3603.6,
+    "weight_per_pcs": 12.0,
+    "image": "parts/timbangan/63186-BZ020.jpg"
+  }
+]

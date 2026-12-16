@@ -1,0 +1,8024 @@
+[
+ {
+  "kanban_code": "51035KK0100062",
+  "part_no": "51035-KK010",
+  "dock": "7Z",
+  "part_name": "PLATE SUB-ASSY  FRAME SIDE RAIL  RH",
+  "unique_no": "4787",
+  "label_pattern": "51035-KK010",
+  "qty_per_box": 30,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0029",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/51035-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 500",
+    "qty": 3,
+    "image": "tmmin/51035-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/51035-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/51035-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "51036KK0100062",
+  "part_no": "51036-KK010",
+  "dock": "7Z",
+  "part_name": "PLATE SUB-ASSY  FRAME SIDE RAIL  LH",
+  "unique_no": "4806",
+  "label_pattern": "51036-KK010",
+  "qty_per_box": 30,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0030",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/51036-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 1000",
+    "qty": 3,
+    "image": "tmmin/51036-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/51036-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/51036-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57771KK0100062",
+  "part_no": "57771-KK010",
+  "dock": "7Z",
+  "part_name": "PLATE  RR SPRING  RH",
+  "unique_no": "4799",
+  "label_pattern": "57771-KK010",
+  "qty_per_box": 20,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0102",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/57771-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 500",
+    "qty": 2,
+    "image": "tmmin/57771-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57771-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57771-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K1900052",
+  "part_no": "89667-0K190",
+  "dock": "7L",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.1",
+  "unique_no": "4646",
+  "label_pattern": "89667-0K190",
+  "qty_per_box": 10,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0251",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 1,
+  "illustration": "tmmin/89667-0K190-7L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "BAG-30",
+    "qty": 1,
+    "image": "tmmin/89667-0K190-7L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K190-7L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K190-7L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K2000052",
+  "part_no": "89668-0K200",
+  "dock": "7L",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.2",
+  "unique_no": "4647",
+  "label_pattern": "89668-0K200",
+  "qty_per_box": 40,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0256",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 4,
+  "illustration": "tmmin/89668-0K200-7L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 4,
+    "image": "tmmin/89668-0K200-7L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K200-7L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K200-7L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "359790K0100052",
+  "part_no": "35979-0K010",
+  "dock": "7L",
+  "part_name": "INSULATOR  TRANSMISSION  RH",
+  "unique_no": "4334",
+  "label_pattern": "35979-0K010",
+  "qty_per_box": 20,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0008",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 2,
+  "illustration": "tmmin/35979-0K010-7L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3B",
+    "qty": 2,
+    "image": "tmmin/35979-0K010-7L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-7L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-7L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "445900K2300052",
+  "part_no": "44590-0K230",
+  "dock": "7L",
+  "part_name": "BRACKET ASSY  BRAKE ACTUATOR",
+  "unique_no": "4593",
+  "label_pattern": "44590-0K230",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0017",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/44590-0K230-7L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Kardus",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-7L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-7L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "PLASTIK",
+    "packing_type": null,
+    "qty": 10,
+    "image": "tmmin/44590-0K230-7L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "77751KK0100052",
+  "part_no": "77751-KK010",
+  "dock": "7L",
+  "part_name": "BRACKET  CHARCOAL CANISTER BASE",
+  "unique_no": "4719",
+  "label_pattern": "77751-KK010",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77751-KK010-7L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Kardus",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/77751-KK010-7L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-7L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-7L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53741KK0300062",
+  "part_no": "53741-KK030",
+  "dock": "7Z",
+  "part_name": "PLATE  FENDER APRON REINFORCE  RH",
+  "unique_no": "4880",
+  "label_pattern": "53741-KK030",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0067",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/53741-KK030-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/53741-KK030-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53741-KK030-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53741-KK030-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53742KK0300062",
+  "part_no": "53742-KK030",
+  "dock": "7Z",
+  "part_name": "PLATE  FENDER APRON REINFORCE  LH",
+  "unique_no": "4881",
+  "label_pattern": "53742-KK030",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0069",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/53742-KK030-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/53742-KK030-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53742-KK030-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53742-KK030-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53745KK0200062",
+  "part_no": "53745-KK020",
+  "dock": "7Z",
+  "part_name": "REINFORCEMENT  FR FDR APRON  RR RH",
+  "unique_no": "4882",
+  "label_pattern": "53745-KK020",
+  "qty_per_box": 70,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0070",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 7,
+  "illustration": "tmmin/53745-KK020-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 7,
+    "image": "tmmin/53745-KK020-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53745-KK020-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53745-KK020-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53746KK0200062",
+  "part_no": "53746-KK020",
+  "dock": "7Z",
+  "part_name": "REINFORCEMENT  FR FDR APRON  RR LH",
+  "unique_no": "4883",
+  "label_pattern": "53746-KK020",
+  "qty_per_box": 70,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0071",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 7,
+  "illustration": "tmmin/53746-KK020-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 7,
+    "image": "tmmin/53746-KK020-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53746-KK020-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53746-KK020-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "55155KK0100062",
+  "part_no": "55155-KK010",
+  "dock": "7Z",
+  "part_name": "BRACKET  ACCELERATOR PEDAL",
+  "unique_no": "4884",
+  "label_pattern": "55155-KK010",
+  "qty_per_box": 20,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0084",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": "SEBELUM PACKING",
+  "tag_count": 2,
+  "illustration": "tmmin/55155-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3B",
+    "qty": 2,
+    "image": "tmmin/55155-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55155-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55155-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57535KK0100062",
+  "part_no": "57535-KK010",
+  "dock": "7Z",
+  "part_name": "BRACE  FR FLOOR  RH",
+  "unique_no": "4963",
+  "label_pattern": "57535-KK010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0098",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/57535-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 10,
+    "image": "tmmin/57535-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57535-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57535-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57536KK0100062",
+  "part_no": "57536-KK010",
+  "dock": "7Z",
+  "part_name": "BRACE  FR FLOOR  LH",
+  "unique_no": "4964",
+  "label_pattern": "57536-KK010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0099",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/57536-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 10,
+    "image": "tmmin/57536-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57536-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57536-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "576960K0100062",
+  "part_no": "57696-0K010",
+  "dock": "7Z",
+  "part_name": "EXTENSION  RR FLOOR CROSS RR SIDE  LH",
+  "unique_no": "4967",
+  "label_pattern": "57696-0K010",
+  "qty_per_box": 80,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0101",
+  "special_packing_qty": 20,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 4,
+  "illustration": "tmmin/57696-0K010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3B",
+    "qty": 4,
+    "image": "tmmin/57696-0K010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57696-0K010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57696-0K010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "58236KK0100062",
+  "part_no": "58236-KK010",
+  "dock": "7Z",
+  "part_name": "BRACKET  CLUTCH TUBE",
+  "unique_no": "4890",
+  "label_pattern": "58236-KK010",
+  "qty_per_box": 150,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0111",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/58236-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 15,
+    "image": "tmmin/58236-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/58236-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/58236-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "58352KK0100062",
+  "part_no": "58352-KK010",
+  "dock": "7Z",
+  "part_name": "REINFORCEMENT  RR FLOOR PANEL  NO.2",
+  "unique_no": "4969",
+  "label_pattern": "58352-KK010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0115",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 20,
+  "illustration": "tmmin/58352-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 20,
+    "image": "tmmin/58352-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/58352-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/58352-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61643KK0100062",
+  "part_no": "61643-KK010",
+  "dock": "7Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  CTR RH",
+  "unique_no": "4831",
+  "label_pattern": "61643-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0120",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61643-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 3,
+    "image": "tmmin/61643-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61643-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61643-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61644KK0100062",
+  "part_no": "61644-KK010",
+  "dock": "7Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  CTR LH",
+  "unique_no": "4832",
+  "label_pattern": "61644-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0121",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61644-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 3,
+    "image": "tmmin/61644-KK010-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61644-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61644-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61655KK0100062",
+  "part_no": "61655-KK010",
+  "dock": "7Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  INNER RH",
+  "unique_no": "4833",
+  "label_pattern": "61655-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0122",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61655-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 3,
+    "image": "tmmin/61655-KK010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61655-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61655-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61656KK0100062",
+  "part_no": "61656-KK010",
+  "dock": "7Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  INNER LH",
+  "unique_no": "4834",
+  "label_pattern": "61656-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0123",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61656-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 3,
+    "image": "tmmin/61656-KK010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61656-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61656-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "616570K0100062",
+  "part_no": "61657-0K010",
+  "dock": "7Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  OUTER",
+  "unique_no": "4835",
+  "label_pattern": "61657-0K010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0124",
+  "special_packing_qty": 20,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61657-0K010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 5,
+    "image": "tmmin/61657-0K010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61657-0K010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61657-0K010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "616770K0100062",
+  "part_no": "61677-0K010",
+  "dock": "7Z",
+  "part_name": "REINFORCE  SEAT BELT ANCHOR  NO.2 LWR RH",
+  "unique_no": "4836",
+  "label_pattern": "61677-0K010",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0127",
+  "special_packing_qty": 20,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 5,
+  "illustration": "tmmin/61677-0K010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "BAG-30",
+    "qty": 5,
+    "image": "tmmin/61677-0K010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61677-0K010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61677-0K010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61768KK0300062",
+  "part_no": "61768-KK030",
+  "dock": "7Z",
+  "part_name": "REINFORCE  BELT ANC TO QTR  INNER LWR RH",
+  "unique_no": "4840",
+  "label_pattern": "61768-KK030",
+  "qty_per_box": 50,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0132",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/61768-KK030-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 5,
+    "image": "tmmin/61768-KK030-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61768-KK030-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61768-KK030-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61769KK0200062",
+  "part_no": "61769-KK020",
+  "dock": "7Z",
+  "part_name": "REINFORCE  BELT ANC TO QTR  INNER LWR LH",
+  "unique_no": "4841",
+  "label_pattern": "61769-KK020",
+  "qty_per_box": 50,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0134",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/61769-KK020-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 300",
+    "qty": 5,
+    "image": "tmmin/61769-KK020-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61769-KK020-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61769-KK020-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61958KK0100062",
+  "part_no": "61958-KK010",
+  "dock": "7Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.1 RH",
+  "unique_no": "4842",
+  "label_pattern": "61958-KK010",
+  "qty_per_box": 40,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0138",
+  "special_packing_qty": 20,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/61958-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 500",
+    "qty": 2,
+    "image": "tmmin/61958-KK010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61958-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61958-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61959KK0100062",
+  "part_no": "61959-KK010",
+  "dock": "7Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.2 RH",
+  "unique_no": "4843",
+  "label_pattern": "61959-KK010",
+  "qty_per_box": 20,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0139",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/61959-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 500",
+    "qty": 2,
+    "image": "tmmin/61959-KK010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61959-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61959-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61969KK0100062",
+  "part_no": "61969-KK010",
+  "dock": "7Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.2 LH",
+  "unique_no": "4844",
+  "label_pattern": "61969-KK010",
+  "qty_per_box": 30,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0140",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perwire",
+  "anti_rust_oil": "SESUDAH PACKING",
+  "tag_count": 0,
+  "illustration": "tmmin/61969-KK010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Wire",
+    "packing_type": "1.2 X 500",
+    "qty": 3,
+    "image": "tmmin/61969-KK010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61969-KK010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61969-KK010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "77350KK0800062",
+  "part_no": "77350-KK080",
+  "dock": "7Z",
+  "part_name": "LID ASSY  FUEL FILLER OPENING",
+  "unique_no": "4980",
+  "label_pattern": "77350-KK080",
+  "qty_per_box": 10,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0221",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77350-KK080-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Kardus",
+    "packing_type": "113",
+    "qty": 1,
+    "image": "tmmin/77350-KK080-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "Plastik",
+    "packing_type": "Bublebag",
+    "qty": 5,
+    "image": "tmmin/77350-KK080-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "KUMISIKIRI",
+    "packing_type": "-",
+    "qty": 1,
+    "image": "tmmin/77350-KK080-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "776750K0100062",
+  "part_no": "77675-0K010",
+  "dock": "7Z",
+  "part_name": "BRACKET  FUEL TANK FIL PIPE PROTR  NO.1",
+  "unique_no": "4847",
+  "label_pattern": "77675-0K010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0223",
+  "special_packing_qty": 20,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/77675-0K010-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "Plastik",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/77675-0K010-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77675-0K010-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77675-0K010-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "82715-0K170",
+  "dock": "1E",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "L07E",
+  "label_pattern": "82715-0K170",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0238",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "51035-KK010",
+  "dock": "1J",
+  "part_name": "PLATE SUB-ASSY  FRAME SIDE RAIL  RH",
+  "unique_no": "8073",
+  "label_pattern": "51035-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0029",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "51036-KK010",
+  "dock": "1J",
+  "part_name": "PLATE SUB-ASSY  FRAME SIDE RAIL  LH",
+  "unique_no": "8074",
+  "label_pattern": "51036-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0030",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "57771-KK010",
+  "dock": "1J",
+  "part_name": "PLATE  RR SPRING  RH",
+  "unique_no": "8241",
+  "label_pattern": "57771-KK010",
+  "qty_per_box": 20,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0102",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "445900K2300012",
+  "part_no": "44590-0K230",
+  "dock": "1L",
+  "part_name": "BRACKET ASSY  BRAKE ACTUATOR",
+  "unique_no": "7356",
+  "label_pattern": "44590-0K230",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0017",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/44590-0K230-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/44590-0K230-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "47356KK0300012",
+  "part_no": "47356-KK030",
+  "dock": "1L",
+  "part_name": "BRACKET  FLEXIBLE HOSE  NO.6",
+  "unique_no": "7117",
+  "label_pattern": "47356-KK030",
+  "qty_per_box": 50,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0026",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 5,
+  "illustration": "tmmin/47356-KK030-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 5,
+    "image": "tmmin/47356-KK030-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/47356-KK030-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/47356-KK030-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "77751KK0100012",
+  "part_no": "77751-KK010",
+  "dock": "1L",
+  "part_name": "BRACKET  CHARCOAL CANISTER BASE",
+  "unique_no": "7512",
+  "label_pattern": "77751-KK010",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77751-KK010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/77751-KK010-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689460K0600012",
+  "part_no": "68946-0K060",
+  "dock": "1L",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR LH",
+  "unique_no": "7119",
+  "label_pattern": "68946-0K060",
+  "qty_per_box": 40,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0200",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 4,
+  "illustration": "tmmin/68946-0K060-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 4,
+    "image": "tmmin/68946-0K060-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68946-0K060-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68946-0K060-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689450K0600012",
+  "part_no": "68945-0K060",
+  "dock": "1L",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR RH",
+  "unique_no": "7118",
+  "label_pattern": "68945-0K060",
+  "qty_per_box": 40,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0196",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 4,
+  "illustration": "tmmin/68945-0K060-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 4,
+    "image": "tmmin/68945-0K060-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68945-0K060-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68945-0K060-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689480K0500012",
+  "part_no": "68948-0K050",
+  "dock": "1L",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR LH",
+  "unique_no": "7121",
+  "label_pattern": "68948-0K050",
+  "qty_per_box": 50,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0205",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 5,
+  "illustration": "tmmin/68948-0K050-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 5,
+    "image": "tmmin/68948-0K050-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68948-0K050-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68948-0K050-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689470K0500012",
+  "part_no": "68947-0K050",
+  "dock": "1L",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR RH",
+  "unique_no": "7120",
+  "label_pattern": "68947-0K050",
+  "qty_per_box": 50,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0203",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 5,
+  "illustration": "tmmin/68947-0K050-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 5,
+    "image": "tmmin/68947-0K050-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68947-0K050-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68947-0K050-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "314840K0100012",
+  "part_no": "31484-0K010",
+  "dock": "1L",
+  "part_name": "BRACKET  FLEXIBLE HOSE",
+  "unique_no": "1501",
+  "label_pattern": "31484-0K010",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0005",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/31484-0K010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/31484-0K010-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/31484-0K010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/31484-0K010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "359790K0100012",
+  "part_no": "35979-0K010",
+  "dock": "1L",
+  "part_name": "INSULATOR  TRANSMISSION  RH",
+  "unique_no": "7115",
+  "label_pattern": "35979-0K010",
+  "qty_per_box": 20,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0008",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 2,
+  "illustration": "tmmin/35979-0K010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3B",
+    "qty": 2,
+    "image": "tmmin/35979-0K010-1L-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K4700012",
+  "part_no": "82715-0K470",
+  "dock": "1L",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "1509",
+  "label_pattern": "82715-0K470",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0240",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 20,
+  "illustration": "tmmin/82715-0K470-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 20,
+    "image": "tmmin/82715-0K470-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K470-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K470-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00050012",
+  "part_no": "90460-T0005",
+  "dock": "1L",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1527",
+  "label_pattern": "90460-T0005",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0259",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": null,
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": 10,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00100012",
+  "part_no": "90460-T0010",
+  "dock": "1L",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "3162",
+  "label_pattern": "90460-T0010",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0262",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/90460-T0010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3I",
+    "qty": 10,
+    "image": "tmmin/90460-T0010-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K4610012",
+  "part_no": "82715-0K461",
+  "dock": "1L",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "1508",
+  "label_pattern": "82715-0K461",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0239",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 20,
+  "illustration": "tmmin/82715-0K461-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 20,
+    "image": "tmmin/82715-0K461-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K461-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K461-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K8200012",
+  "part_no": "82715-0K820",
+  "dock": "1L",
+  "part_name": "BRACKET WIRING HARNES CLAMP",
+  "unique_no": "1512",
+  "label_pattern": "82715-0K820",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0241",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 20,
+  "illustration": "tmmin/82715-0K820-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 20,
+    "image": "tmmin/82715-0K820-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K820-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K820-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "464510K0500012",
+  "part_no": "46451-0K050",
+  "dock": "1L",
+  "part_name": "BRACKET  CABLE SUPPORT",
+  "unique_no": "6283",
+  "label_pattern": "46451-0K050",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0023",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/46451-0K050-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "90461T00070012",
+  "part_no": "90461-T0007",
+  "dock": "1L",
+  "part_name": "CLAMP",
+  "unique_no": "7124",
+  "label_pattern": "90461-T0007",
+  "qty_per_box": 300,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0266",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 30,
+  "illustration": "tmmin/90461-T0007-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 30,
+    "image": "tmmin/90461-T0007-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90461-T0007-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90461-T0007-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00200012",
+  "part_no": "90460-T0020",
+  "dock": "1L",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "6203",
+  "label_pattern": "90460-T0020",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0265",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/90460-T0020-1L-A.JPG",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3I",
+    "qty": 10,
+    "image": "tmmin/90460-T0020-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0020-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0020-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150DM600012",
+  "part_no": "82715-0DM60",
+  "dock": "1L",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "2573",
+  "label_pattern": "82715-0DM60",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0228",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/82715-0DM60-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": "3A",
+    "qty": 1,
+    "image": "tmmin/82715-0DM60-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM60-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM60-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150DM700012",
+  "part_no": "82715-0DM70",
+  "dock": "1L",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "2574",
+  "label_pattern": "82715-0DM70",
+  "qty_per_box": 180,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0229",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 18,
+  "illustration": "tmmin/82715-0DM70-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 18,
+    "image": "tmmin/82715-0DM70-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM70-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM70-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "445900K2300011",
+  "part_no": "44590-0K230",
+  "dock": "1N",
+  "part_name": "BRACKET ASSY  BRAKE ACTUATOR",
+  "unique_no": "7356",
+  "label_pattern": "44590-0K230",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0017",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/44590-0K230-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/44590-0K230-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/44590-0K230-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T000500SPR",
+  "part_no": "90460-T0005",
+  "dock": "7N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1527",
+  "label_pattern": "90460-T0005",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0259",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0005-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3I",
+    "qty": 1,
+    "image": "tmmin/90460-T0005-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0005-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0005-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "359790K0100011",
+  "part_no": "35979-0K010",
+  "dock": "1N",
+  "part_name": "INSULATOR  TRANSMISSION  RH",
+  "unique_no": "7115",
+  "label_pattern": "35979-0K010",
+  "qty_per_box": 25,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0008",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/35979-0K010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/35979-0K010-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/35979-0K010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K8200011",
+  "part_no": "82715-0K820",
+  "dock": "1N",
+  "part_name": "BRACKET WIRING HARNES CLAMP",
+  "unique_no": "1512",
+  "label_pattern": "82715-0K820",
+  "qty_per_box": 200,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0241",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-0K820-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/82715-0K820-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/82715-0K820-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K820-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K4610011",
+  "part_no": "82715-0K461",
+  "dock": "1N",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "1508",
+  "label_pattern": "82715-0K461",
+  "qty_per_box": 200,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0239",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-0K461-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/82715-0K461-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/82715-0K461-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K461-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00040011",
+  "part_no": "90460-T0004",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1526",
+  "label_pattern": "90460-T0004",
+  "qty_per_box": 100,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0258",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0004-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/90460-T0004-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/90460-T0004-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0004-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "488240K0100011",
+  "part_no": "48824-0K010",
+  "dock": "1N",
+  "part_name": "BRACKET  STABILIZER",
+  "unique_no": "1503",
+  "label_pattern": "48824-0K010",
+  "qty_per_box": 20,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0027",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/48824-0K010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/48824-0K010-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "3B",
+    "qty": 1,
+    "image": "tmmin/48824-0K010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/48824-0K010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K0700011",
+  "part_no": "89667-0K070",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.1",
+  "unique_no": "2535",
+  "label_pattern": "89667-0K070",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0250",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K070-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89667-0K070-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89667-0K070-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K070-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "77751KK0100011",
+  "part_no": "77751-KK010",
+  "dock": "1N",
+  "part_name": "BRACKET  CHARCOAL CANISTER BASE",
+  "unique_no": "7512",
+  "label_pattern": "77751-KK010",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0224",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77751-KK010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/77751-KK010-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/77751-KK010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689450D0900011",
+  "part_no": "68945-0D090",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR RH",
+  "unique_no": "2657",
+  "label_pattern": "68945-0D090",
+  "qty_per_box": 80,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0193",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68945-0D090-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/68945-0D090-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "SOFT SHEET",
+    "packing_type": "-",
+    "qty": 40,
+    "image": "tmmin/68945-0D090-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "KUMISIKIRI",
+    "packing_type": null,
+    "qty": 1,
+    "image": "tmmin/68945-0D090-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "464510K0500011",
+  "part_no": "46451-0K050",
+  "dock": "1N",
+  "part_name": "BRACKET  CABLE SUPPORT",
+  "unique_no": "6283",
+  "label_pattern": "46451-0K050",
+  "qty_per_box": 50,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0023",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T002000SPR",
+  "part_no": "90460-T0020",
+  "dock": "7N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "6203",
+  "label_pattern": "90460-T0020",
+  "qty_per_box": 130,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0265",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0020-1N-A.JPG",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90460-T0020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "86214KK0100011",
+  "part_no": "86214-KK010",
+  "dock": "1N",
+  "part_name": "BRACKET  RADIO EARTH",
+  "unique_no": "2533",
+  "label_pattern": "86214-KK010",
+  "qty_per_box": 60,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0242",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/86214-KK010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/86214-KK010-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/86214-KK010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/86214-KK010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00170011",
+  "part_no": "90460-T0017",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "2838",
+  "label_pattern": "90460-T0017",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0263",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0017-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90460-T0017-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0017-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0017-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150DM600011",
+  "part_no": "82715-0DM60",
+  "dock": "1N",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "2573",
+  "label_pattern": "82715-0DM60",
+  "qty_per_box": 100,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0228",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-0DM60-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/82715-0DM60-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/82715-0DM60-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM60-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670D3500011",
+  "part_no": "89667-0D350",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.1",
+  "unique_no": "2895",
+  "label_pattern": "89667-0D350",
+  "qty_per_box": 10,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0247",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0D350-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89667-0D350-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89667-0D350-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0D350-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K0900011",
+  "part_no": "89668-0K090",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.2",
+  "unique_no": "2536",
+  "label_pattern": "89668-0K090",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0255",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K090-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89668-0K090-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/89668-0K090-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K090-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00180011",
+  "part_no": "90460-T0018",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "6028",
+  "label_pattern": "90460-T0018",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0264",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0018-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90460-T0018-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0018-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0018-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "239250L0100012",
+  "part_no": "23925-0L010",
+  "dock": "1L",
+  "part_name": "STAY  FUEL FILTER SUPPORT",
+  "unique_no": "7116",
+  "label_pattern": "23925-0L010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0003",
+  "special_packing_qty": 10,
+  "special_packing_type": "Perplastik",
+  "anti_rust_oil": null,
+  "tag_count": 10,
+  "illustration": "tmmin/23925-0L010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "3A",
+    "qty": 10,
+    "image": "tmmin/23925-0L010-1L-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/23925-0L010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/23925-0L010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00070011",
+  "part_no": "90460-T0007",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1529",
+  "label_pattern": "90460-T0007",
+  "qty_per_box": 100,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0261",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0007-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "113",
+    "qty": 1,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K0200011",
+  "part_no": "89667-0K020",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.1",
+  "unique_no": "1517",
+  "label_pattern": "89667-0K020",
+  "qty_per_box": 20,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0249",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89667-0K020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89667-0K020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150DM700011",
+  "part_no": "82715-0DM70",
+  "dock": "1N",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "2574",
+  "label_pattern": "82715-0DM70",
+  "qty_per_box": 180,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0229",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-0DM70-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "011",
+    "qty": 1,
+    "image": "tmmin/82715-0DM70-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/82715-0DM70-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0DM70-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689460D0200011",
+  "part_no": "68946-0D020",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR LH",
+  "unique_no": "2658",
+  "label_pattern": "68946-0D020",
+  "qty_per_box": 80,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0197",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68946-0D020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/68946-0D020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "SOFT SHEET",
+    "packing_type": "-",
+    "qty": 40,
+    "image": "tmmin/68946-0D020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "KUMISIKIRI",
+    "packing_type": null,
+    "qty": 1,
+    "image": "tmmin/68946-0D020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00100011",
+  "part_no": "90460-T0010",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "3162",
+  "label_pattern": "90460-T0010",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0262",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90460-T0010-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K0200011",
+  "part_no": "89668-0K020",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.2",
+  "unique_no": "1521",
+  "label_pattern": "89668-0K020",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0254",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89668-0K020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89668-0K020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90461T00070011",
+  "part_no": "90461-T0007",
+  "dock": "1N",
+  "part_name": "CLAMP",
+  "unique_no": "7124",
+  "label_pattern": "90461-T0007",
+  "qty_per_box": 300,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0266",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90461-T0007-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90461-T0007-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90461-T0007-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90461-T0007-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689480K0200011",
+  "part_no": "68948-0K020",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR LH",
+  "unique_no": "4660",
+  "label_pattern": "68948-0K020",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0204",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68948-0K020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68948-0K020-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68948-0K020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68948-0K020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689460K0300011",
+  "part_no": "68946-0K030",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR LH",
+  "unique_no": "4750",
+  "label_pattern": "68946-0K030",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0198",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68946-0K030-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68946-0K030-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68946-0K030-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68946-0K030-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "48824KK0100011",
+  "part_no": "48824-KK010",
+  "dock": "1N",
+  "part_name": "BRACKET  STABILIZER",
+  "unique_no": "4478",
+  "label_pattern": "48824-KK010",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0028",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/48824-KK010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/48824-KK010-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/48824-KK010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/48824-KK010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689470K0200011",
+  "part_no": "68947-0K020",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR RH",
+  "unique_no": "4659",
+  "label_pattern": "68947-0K020",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0202",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68947-0K020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68947-0K020-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68947-0K020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68947-0K020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689470K0500011",
+  "part_no": "68947-0K050",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR RH",
+  "unique_no": "7120",
+  "label_pattern": "68947-0K050",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0203",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68947-0K050-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68947-0K050-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68947-0K050-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68947-0K050-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689450K0410011",
+  "part_no": "68945-0K041",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR RH",
+  "unique_no": "4749",
+  "label_pattern": "68945-0K041",
+  "qty_per_box": 40,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0195",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68945-0K041-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68945-0K041-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68945-0K041-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68945-0K041-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "47356KK0200011",
+  "part_no": "47356-KK020",
+  "dock": "1N",
+  "part_name": "BRACKET  FLEXIBLE HOSE  NO.6",
+  "unique_no": "4261",
+  "label_pattern": "47356-KK020",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0025",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/47356-KK020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/47356-KK020-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/47356-KK020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/47356-KK020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "314840K0100011",
+  "part_no": "31484-0K010",
+  "dock": "1N",
+  "part_name": "BRACKET  FLEXIBLE HOSE",
+  "unique_no": "1501",
+  "label_pattern": "31484-0K010",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0005",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/31484-0K010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/31484-0K010-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/31484-0K010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/31484-0K010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "47356KK0300011",
+  "part_no": "47356-KK030",
+  "dock": "1N",
+  "part_name": "BRACKET  FLEXIBLE HOSE  NO.6",
+  "unique_no": "7117",
+  "label_pattern": "47356-KK030",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0026",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/47356-KK030-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/47356-KK030-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/47356-KK030-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/47356-KK030-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61125KK0100011",
+  "part_no": "61125-KK010",
+  "dock": "1N",
+  "part_name": "REINFORCEMENT  COWL SIDE PANEL  RH",
+  "unique_no": "4534",
+  "label_pattern": "61125-KK010",
+  "qty_per_box": 70,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0118",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61125-KK010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/61125-KK010-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/61125-KK010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61125-KK010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689450K0600011",
+  "part_no": "68945-0K060",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR RH",
+  "unique_no": "7118",
+  "label_pattern": "68945-0K060",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0196",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68945-0K060-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68945-0K060-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "3B",
+    "qty": 1,
+    "image": "tmmin/68945-0K060-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68945-0K060-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689480K0500011",
+  "part_no": "68948-0K050",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  LWR LH",
+  "unique_no": "7121",
+  "label_pattern": "68948-0K050",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0205",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68948-0K050-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68948-0K050-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68948-0K050-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68948-0K050-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689450K0300011",
+  "part_no": "68945-0K030",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR RH",
+  "unique_no": "4748",
+  "label_pattern": "68945-0K030",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0194",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68945-0K030-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68945-0K030-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68945-0K030-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68945-0K030-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "827150K4700011",
+  "part_no": "82715-0K470",
+  "dock": "1N",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "1509",
+  "label_pattern": "82715-0K470",
+  "qty_per_box": 200,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0240",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-0K470-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/82715-0K470-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/82715-0K470-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-0K470-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689460K0410011",
+  "part_no": "68946-0K041",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR LH",
+  "unique_no": "4751",
+  "label_pattern": "68946-0K041",
+  "qty_per_box": 40,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0199",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68946-0K041-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68946-0K041-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/68946-0K041-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68946-0K041-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "895890K0400011",
+  "part_no": "89589-0K040",
+  "dock": "1N",
+  "part_name": "BRACKET  AIR INJECTION CONTROL",
+  "unique_no": "4720",
+  "label_pattern": "89589-0K040",
+  "qty_per_box": 80,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0244",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89589-0K040-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89589-0K040-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89589-0K040-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89589-0K040-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K2300011",
+  "part_no": "89668-0K230",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.2",
+  "unique_no": "6284",
+  "label_pattern": "89668-0K230",
+  "qty_per_box": 60,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0257",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K230-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89668-0K230-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89668-0K230-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K230-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "689460K0600011",
+  "part_no": "68946-0K060",
+  "dock": "1N",
+  "part_name": "BRACKET  BACK DOOR DAMPER STAY  UPR LH",
+  "unique_no": "7119",
+  "label_pattern": "68946-0K060",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0200",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/68946-0K060-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/68946-0K060-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "3B",
+    "qty": 1,
+    "image": "tmmin/68946-0K060-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/68946-0K060-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T00060011",
+  "part_no": "90460-T0006",
+  "dock": "1N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1528",
+  "label_pattern": "90460-T0006",
+  "qty_per_box": 100,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0260",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0006-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "113",
+    "qty": 1,
+    "image": "tmmin/90460-T0006-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0006-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0006-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "57696-0K010",
+  "dock": "1Y",
+  "part_name": "EXTENSION  RR FLOOR CROSS RR SIDE  LH",
+  "unique_no": "3125",
+  "label_pattern": "57696-0K010",
+  "qty_per_box": 80,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0101",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67288-0K020",
+  "dock": "1Y",
+  "part_name": "REINFORECEMENT  BACK DOOR SIDE STOPPER",
+  "unique_no": "3128",
+  "label_pattern": "67288-0K020",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0167",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67288-0K021",
+  "dock": "1Y",
+  "part_name": "REINFORECEMENT  BACK DOOR SIDE STOPPER",
+  "unique_no": "5537",
+  "label_pattern": "67288-0K021",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0168",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "773500K0800061",
+  "part_no": "77350-0K080",
+  "dock": "H7",
+  "part_name": "LID ASSY  FUEL FILLER OPENING",
+  "unique_no": "8182",
+  "label_pattern": "77350-0K0?0",
+  "qty_per_box": 10,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0220",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77350-0K080-7Y-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "113",
+    "qty": 1,
+    "image": "tmmin/77350-0K080-7Y-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BUBLE SHEET",
+    "packing_type": null,
+    "qty": 5,
+    "image": "tmmin/77350-0K080-7Y-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "KUMISIKIRI",
+    "packing_type": null,
+    "qty": 1,
+    "image": "tmmin/77350-0K080-7Y-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "77675-0K010",
+  "dock": "1Y",
+  "part_name": "BRACKET  FUEL TANK FIL PIPE PROTR  NO.1",
+  "unique_no": "3131",
+  "label_pattern": "77675-0K010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0223",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "82715-0K010",
+  "dock": "1Y",
+  "part_name": "BRACKET  WIRING HARNESS CLAMP",
+  "unique_no": "3132",
+  "label_pattern": "82715-0K010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0237",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "53741-KK010",
+  "dock": "1Z",
+  "part_name": "PLATE  FENDER APRON REINFORCE  RH",
+  "unique_no": "8060",
+  "label_pattern": "53741-KK010",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0066",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "53742-KK010",
+  "dock": "1Z",
+  "part_name": "PLATE  FENDER APRON REINFORCE  LH",
+  "unique_no": "8061",
+  "label_pattern": "53742-KK010",
+  "qty_per_box": 100,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0068",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "55124-KK010",
+  "dock": "1Z",
+  "part_name": "SHIELD  STEERING SUPPORT",
+  "unique_no": "8062",
+  "label_pattern": "55124-KK010",
+  "qty_per_box": 80,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0077",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "55124-KK020",
+  "dock": "1Z",
+  "part_name": "SHIELD  STEERING SUPPORT",
+  "unique_no": "8298",
+  "label_pattern": "55124-KK020",
+  "qty_per_box": 80,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0078",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "55125-KK010",
+  "dock": "1Z",
+  "part_name": "BRACKET  STEERING SUPPORT",
+  "unique_no": "8063",
+  "label_pattern": "55125-KK010",
+  "qty_per_box": 60,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0079",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "55125-KK020",
+  "dock": "1Z",
+  "part_name": "BRACKET  STEERING SUPPORT",
+  "unique_no": "8299",
+  "label_pattern": "55125-KK020",
+  "qty_per_box": 60,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0080",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "57535-KK010",
+  "dock": "1Z",
+  "part_name": "BRACE  FR FLOOR  RH",
+  "unique_no": "8239",
+  "label_pattern": "57535-KK010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0098",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "57536-KK010",
+  "dock": "1Z",
+  "part_name": "BRACE  FR FLOOR  LH",
+  "unique_no": "8240",
+  "label_pattern": "57536-KK010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0099",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "57696-0K010",
+  "dock": "1Z",
+  "part_name": "EXTENSION  RR FLOOR CROSS RR SIDE  LH",
+  "unique_no": "3125",
+  "label_pattern": "57696-0K010",
+  "qty_per_box": 80,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0101",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "58352-KK010",
+  "dock": "1Z",
+  "part_name": "REINFORCEMENT  RR FLOOR PANEL  NO.2",
+  "unique_no": "8066",
+  "label_pattern": "58352-KK010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0115",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61643-KK010",
+  "dock": "1Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  CTR RH",
+  "unique_no": "8064",
+  "label_pattern": "61643-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0120",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61644-KK010",
+  "dock": "1Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  CTR LH",
+  "unique_no": "8065",
+  "label_pattern": "61644-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0121",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61655-KK010",
+  "dock": "1Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  INNER RH",
+  "unique_no": "8067",
+  "label_pattern": "61655-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0122",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61656-KK010",
+  "dock": "1Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  INNER LH",
+  "unique_no": "8068",
+  "label_pattern": "61656-KK010",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0123",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61657-0K010",
+  "dock": "1Z",
+  "part_name": "GUSSET  QUARTER WHEEL HOUSE  OUTER",
+  "unique_no": "5424",
+  "label_pattern": "61657-0K010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0124",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61677-0K010",
+  "dock": "1Z",
+  "part_name": "REINFORCE  SEAT BELT ANCHOR  NO.2 LWR RH",
+  "unique_no": "5425",
+  "label_pattern": "61677-0K010",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0127",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61761-0K030",
+  "dock": "1Z",
+  "part_name": "REINFORCE  SEAT BELT ANCHOR  NO.1 UPR RH",
+  "unique_no": "8069",
+  "label_pattern": "61761-0K030",
+  "qty_per_box": 50,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0129",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61762-0K030",
+  "dock": "1Z",
+  "part_name": "REINFORCE  SEAT BELT ANCHOR  NO.1 UPR LH",
+  "unique_no": "8070",
+  "label_pattern": "61762-0K030",
+  "qty_per_box": 50,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0130",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61768-0K030",
+  "dock": "1Z",
+  "part_name": "REINFORCE  BELT ANC TO QTR  INNER LWR RH",
+  "unique_no": "8071",
+  "label_pattern": "61768-0K030",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0131",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61769-0K030",
+  "dock": "1Z",
+  "part_name": "REINFORCE  BELT ANC TO QTR  INNER LWR LH",
+  "unique_no": "8072",
+  "label_pattern": "61769-0K030",
+  "qty_per_box": 30,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0133",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61777-0K030",
+  "dock": "1Z",
+  "part_name": "RETAINER  BACK DOOR SIDE STOPPER  RH",
+  "unique_no": "8076",
+  "label_pattern": "61777-0K030",
+  "qty_per_box": 160,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0135",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61958-KK010",
+  "dock": "1Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.1 RH",
+  "unique_no": "8075",
+  "label_pattern": "61958-KK010",
+  "qty_per_box": 40,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0138",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61959-KK010",
+  "dock": "1Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.2 RH",
+  "unique_no": "8077",
+  "label_pattern": "61959-KK010",
+  "qty_per_box": 25,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0139",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "61969-KK010",
+  "dock": "1Z",
+  "part_name": "BRACKET  RR SEAT LEG  NO.2 LH",
+  "unique_no": "8078",
+  "label_pattern": "61969-KK010",
+  "qty_per_box": 30,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0140",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "63197-0K010",
+  "dock": "1Z",
+  "part_name": "REINFORCE  SEAT BELT ANC TO BACK FRAME",
+  "unique_no": "8271",
+  "label_pattern": "63197-0K010",
+  "qty_per_box": 10,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0141",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "64015-0K010",
+  "dock": "1Z",
+  "part_name": "PANEL SUB-ASSY  BACK CORNER  INNER RH",
+  "unique_no": "8079",
+  "label_pattern": "64015-0K010",
+  "qty_per_box": 70,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0142",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "64016-0K010",
+  "dock": "1Z",
+  "part_name": "PANEL SUB-ASSY  BACK CORNER  INNER LH",
+  "unique_no": "8080",
+  "label_pattern": "64016-0K010",
+  "qty_per_box": 70,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0143",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67167-0K020",
+  "dock": "1Z",
+  "part_name": "EXTENSION  RR DOOR INS PNL REINF  RR RH",
+  "unique_no": "8313",
+  "label_pattern": "67167-0K020",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0153",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67168-0K020",
+  "dock": "1Z",
+  "part_name": "EXTENSION  RR DOOR INS PNL REINF  RR LH",
+  "unique_no": "8314",
+  "label_pattern": "67168-0K020",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0155",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67185-0D030",
+  "dock": "1Z",
+  "part_name": "RETAINER  RR DOOR HINGE",
+  "unique_no": "8318",
+  "label_pattern": "67185-0D030",
+  "qty_per_box": 250,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0161",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67185-0D040",
+  "dock": "1Z",
+  "part_name": "RETAINER  RR DOOR HINGE",
+  "unique_no": "8319",
+  "label_pattern": "67185-0D040",
+  "qty_per_box": 100,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0162",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67288-0K020",
+  "dock": "1Z",
+  "part_name": "REINFORECEMENT  BACK DOOR SIDE STOPPER",
+  "unique_no": "3128",
+  "label_pattern": "67288-0K020",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0167",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67288-0K021",
+  "dock": "1Z",
+  "part_name": "REINFORECEMENT  BACK DOOR SIDE STOPPER",
+  "unique_no": "5537",
+  "label_pattern": "67288-0K021",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0168",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67361-0K020",
+  "dock": "1Z",
+  "part_name": "RETAINER  BACK DOOR HINGE",
+  "unique_no": "3129",
+  "label_pattern": "67361-0K020",
+  "qty_per_box": 300,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "Z0177",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67391-0K030",
+  "dock": "1Z",
+  "part_name": "REINFORCEMENT  BACK DOOR LOCK",
+  "unique_no": "8326",
+  "label_pattern": "67391-0K030",
+  "qty_per_box": 40,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "G0185",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67441-KK010",
+  "dock": "1Z",
+  "part_name": "PLATE  FR DOOR RR FRAME TO INS PNL  RH",
+  "unique_no": "8327",
+  "label_pattern": "67441-KK010",
+  "qty_per_box": 150,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0187",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "67442-KK010",
+  "dock": "1Z",
+  "part_name": "PLATE  FR DOOR RR FRAME TO INS PNL  LH",
+  "unique_no": "8328",
+  "label_pattern": "67442-KK010",
+  "qty_per_box": 150,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0188",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "68981-0K030",
+  "dock": "1Z",
+  "part_name": "RETAINER  BACK DOOR STAY  RH",
+  "unique_no": "8081",
+  "label_pattern": "68981-0K030",
+  "qty_per_box": 50,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0208",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "68982-0K030",
+  "dock": "1Z",
+  "part_name": "RETAINER  BACK DOOR STAY  LH",
+  "unique_no": "8082",
+  "label_pattern": "68982-0K030",
+  "qty_per_box": 50,
+  "box_type": "6644",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0211",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "773500K0600062",
+  "part_no": "77350-0K060",
+  "dock": "7Z",
+  "part_name": "LID ASSY  FUEL FILLER OPENING",
+  "unique_no": "8083",
+  "label_pattern": "77350-0K060",
+  "qty_per_box": 10,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0219",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77350-0K060-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "113",
+    "qty": 1,
+    "image": "tmmin/77350-0K060-7Z-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "KUMISIKIRI",
+    "packing_type": null,
+    "qty": 1,
+    "image": "tmmin/77350-0K060-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": "Bublesheet",
+    "packing_type": null,
+    "qty": 5,
+    "image": "tmmin/77350-0K060-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": null,
+  "part_no": "77675-0K010",
+  "dock": "1Z",
+  "part_name": "BRACKET  FUEL TANK FIL PIPE PROTR  NO.1",
+  "unique_no": "3131",
+  "label_pattern": "77675-0K010",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "T0223",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": null,
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": null
+   }
+  ]
+ },
+ {
+  "kanban_code": "488240K0100012",
+  "part_no": "48824-0K010",
+  "dock": "1L",
+  "part_name": "BRACKET  STABILIZER",
+  "unique_no": "1503",
+  "label_pattern": "48824-0K010",
+  "qty_per_box": 20,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0027",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/48824-0K010-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/48824-0K010-1L-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "3B",
+    "qty": 1,
+    "image": "tmmin/48824-0K010-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/48824-0K010-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K1900011",
+  "part_no": "89667-0K190",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.1",
+  "unique_no": "7122",
+  "label_pattern": "89667-0K190",
+  "qty_per_box": 10,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0251",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K190-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "011",
+    "qty": 1,
+    "image": "tmmin/89667-0K190-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89667-0K190-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K190-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "359790K0100051",
+  "part_no": "35979-0K010",
+  "dock": "7N",
+  "part_name": "INSULATOR  TRANSMISSION  RH",
+  "unique_no": "4334",
+  "label_pattern": "35979-0K010",
+  "qty_per_box": 25,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0008",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/35979-0K010-7N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/35979-0K010-7N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/35979-0K010-7N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/35979-0K010-7N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K2000011",
+  "part_no": "89668-0K200",
+  "dock": "1N",
+  "part_name": "BRACKET  ENGINE CONTROL COMPUTER  NO.2",
+  "unique_no": "7123",
+  "label_pattern": "89668-0K200",
+  "qty_per_box": 50,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0256",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K200-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89668-0K200-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/89668-0K200-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K200-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "239250L0100011",
+  "part_no": "23925-0L010",
+  "dock": "1N",
+  "part_name": "STAY  FUEL FILTER SUPPORT",
+  "unique_no": "7116",
+  "label_pattern": "23925-0L010",
+  "qty_per_box": 100,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "P0003",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/23925-0L010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/23925-0L010-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": null,
+    "qty": 1,
+    "image": "tmmin/23925-0L010-1N-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/23925-0L010-1N-D.jpeg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57468KK0200062",
+  "part_no": "57468-KK020",
+  "dock": "7Z",
+  "part_name": "BRACKET FR SEAT OUTSIDE RH",
+  "unique_no": "8417",
+  "label_pattern": "57468-KK020",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0096",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/57468-KK020-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "6644",
+    "qty": 1,
+    "image": "tmmin/57468-KK020-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "WIRE",
+    "packing_type": "1.2X500",
+    "qty": 4,
+    "image": "tmmin/57468-KK020-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57468-KK020-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57469KK0200062",
+  "part_no": "57469-KK020",
+  "dock": "7Z",
+  "part_name": "BRACKET FR SEAT OUTSIDE LH",
+  "unique_no": "8418",
+  "label_pattern": "57469-KK020",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0097",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/57469-KK020-7Z-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "6644",
+    "qty": 1,
+    "image": "tmmin/57469-KK020-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "WIRE",
+    "packing_type": "1.2X500",
+    "qty": 4,
+    "image": "tmmin/57469-KK020-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57469-KK020-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K27000SPR",
+  "part_no": "89668-0K270",
+  "dock": "1N",
+  "part_name": "BRACKET ENGINE CONTROL COMPUTER NO.1",
+  "unique_no": "7952",
+  "label_pattern": "89668-0K270",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0098",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K270-1N-A.JPG",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89668-0K270-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89668-0K270-1N-C.JPG"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K270-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K31000SPR",
+  "part_no": "89667-0K310",
+  "dock": "1N",
+  "part_name": "BRACKET ENGINE CONTROL COMPUTER NO.1",
+  "unique_no": "7950",
+  "label_pattern": "89667-0K310",
+  "qty_per_box": 20,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0099",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K310-1N-A.JPG",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89667-0K310-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89667-0K310-1N-C.JPG"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K310-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K26000SPR",
+  "part_no": "89668-0K260",
+  "dock": "1N",
+  "part_name": "BRACKET ENGINE CONTROL COMPUTER NO.2",
+  "unique_no": "7951",
+  "label_pattern": "89668-0K260",
+  "qty_per_box": 40,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0100",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K260-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89668-0K260-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89668-0K260-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K260-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K24000SPR",
+  "part_no": "89667-0K240",
+  "dock": "1N",
+  "part_name": "BRACKET ENGINE CONTROL COMPUTER NO.1",
+  "unique_no": "7949",
+  "label_pattern": "89667-0K240",
+  "qty_per_box": 20,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0101",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K240-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/89667-0K240-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/89667-0K240-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K240-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K31000SPR",
+  "part_no": "89668-0K310",
+  "dock": "1N",
+  "part_name": "BRACKET ENGINE CONTROL COMPUTER NO.1",
+  "unique_no": "7953",
+  "label_pattern": "89668-0K310",
+  "qty_per_box": 40,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0102",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K310-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/89668-0K310-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89668-0K310-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K310-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "32113BZ07000SPR",
+  "part_no": "32113-BZ070",
+  "dock": "1N",
+  "part_name": "PLATE CENTERING",
+  "unique_no": "1307",
+  "label_pattern": "32113-BZ070",
+  "qty_per_box": 80,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/32113-BZ070-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/32113-BZ070-1N-B.jpeg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "AA-5405",
+    "qty": 1,
+    "image": "tmmin/32113-BZ070-1N-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/32113-BZ070-1N-D.jpeg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53751BZ19000SPR",
+  "part_no": "53751-BZ190",
+  "dock": "8N",
+  "part_name": "BRACKET, CHARCOAL CANISTER MOUNTING",
+  "unique_no": "3454",
+  "label_pattern": "53751-BZ190",
+  "qty_per_box": 200,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/53751-BZ190-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/53751-BZ190-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/53751-BZ190-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53751-BZ190-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "55132BZ09000SPR",
+  "part_no": "55132-BZ090",
+  "dock": "8N",
+  "part_name": "REINFORCEMENT, DASH PANEL, NO.2",
+  "unique_no": "3457",
+  "label_pattern": "55132-BZ090",
+  "qty_per_box": 50,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/55132-BZ090-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/55132-BZ090-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/55132-BZ090-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55132-BZ090-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "89439BZ25000SPR",
+  "part_no": "89439-BZ250",
+  "dock": "8N",
+  "part_name": "BRACKET, SENSOR",
+  "unique_no": "5202",
+  "label_pattern": "89439-BZ250",
+  "qty_per_box": 30,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89439-BZ250-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/89439-BZ250-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/89439-BZ250-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89439-BZ250-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T001700SPR",
+  "part_no": "90460-T0017",
+  "dock": "8N",
+  "part_name": "CLAMP, HOSE",
+  "unique_no": "2838",
+  "label_pattern": "90460-T0017",
+  "qty_per_box": 100,
+  "box_type": "FB-112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0017-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/90460-T0017-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/90460-T0017-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0017-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "16575BZ06000SPR",
+  "part_no": "16575-BZ060",
+  "dock": "8N",
+  "part_name": "BRACKET, WATER HOSE CLAMP",
+  "unique_no": "5114",
+  "label_pattern": "16575-BZ060",
+  "qty_per_box": 200,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/16575-BZ060-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/16575-BZ060-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/16575-BZ060-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/16575-BZ060-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "447810J02000SPR",
+  "part_no": "44781-0J020",
+  "dock": "8N",
+  "part_name": "BRACKET, HOSE",
+  "unique_no": "-",
+  "label_pattern": "44781-0J020",
+  "qty_per_box": 320,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/44781-0J020-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/44781-0J020-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/44781-0J020-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/44781-0J020-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "47381BZ23000SPR",
+  "part_no": "47381-BZ230",
+  "dock": "8N",
+  "part_name": "BRACKET, TUBE CLAMP",
+  "unique_no": "-",
+  "label_pattern": "47381-BZ230",
+  "qty_per_box": 500,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/47381-BZ230-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/47381-BZ230-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/47381-BZ230-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/47381-BZ230-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "55779BZ09000SPR",
+  "part_no": "55779-BZ090",
+  "dock": "8N",
+  "part_name": "BRACKET, WIRING HARNESS MOUNTING",
+  "unique_no": "-",
+  "label_pattern": "55779-BZ090",
+  "qty_per_box": 50,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/55779-BZ090-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/55779-BZ090-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/55779-BZ090-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55779-BZ090-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61715BZ08000SPR",
+  "part_no": "61715-BZ080",
+  "dock": "8N",
+  "part_name": "EXTENSION, ROOF SIDE, INNER UPR RH",
+  "unique_no": "4283",
+  "label_pattern": "61715-BZ080",
+  "qty_per_box": 50,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61715-BZ080-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/61715-BZ080-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/61715-BZ080-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61715-BZ080-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "61716BZ08000SPR",
+  "part_no": "61716-BZ080",
+  "dock": "8N",
+  "part_name": "EXTENSION, ROOF SIDE, INNER UPR LH",
+  "unique_no": "4370",
+  "label_pattern": "61716-BZ080",
+  "qty_per_box": 50,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/61716-BZ080-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/61716-BZ080-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/61716-BZ080-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/61716-BZ080-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "63185BZ05000SPR",
+  "part_no": "63185-BZ050",
+  "dock": "8N",
+  "part_name": "BRACKET, ROOF GARNISH, RH",
+  "unique_no": "4458",
+  "label_pattern": "63185-BZ050",
+  "qty_per_box": 500,
+  "box_type": "FB-112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/63185-BZ050-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/63185-BZ050-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/63185-BZ050-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/63185-BZ050-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "65565BZ11100SPR",
+  "part_no": "65565-BZ111",
+  "dock": "8N",
+  "part_name": "PATCH, SIDE PANEL RR END, RH",
+  "unique_no": "5914",
+  "label_pattern": "65565-BZ111",
+  "qty_per_box": 13,
+  "box_type": "GG-5114",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/65565-BZ111-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "GG-5114",
+    "qty": 1,
+    "image": "tmmin/65565-BZ111-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/65565-BZ111-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/65565-BZ111-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "65566BZ10100SPR",
+  "part_no": "65566-BZ101",
+  "dock": "8N",
+  "part_name": "PATCH, SIDE PANEL RR END, LH",
+  "unique_no": "5915",
+  "label_pattern": "65566-BZ101",
+  "qty_per_box": 13,
+  "box_type": "GG-5114",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/65566-BZ101-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "GG-5114",
+    "qty": 1,
+    "image": "tmmin/65566-BZ101-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/65566-BZ101-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/65566-BZ101-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "67391BZ22000SPR",
+  "part_no": "67391-BZ220",
+  "dock": "8N",
+  "part_name": "REINFORCEMENT, BACK DOOR LOCK",
+  "unique_no": "4699",
+  "label_pattern": "67391-BZ220",
+  "qty_per_box": 45,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/67391-BZ220-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/67391-BZ220-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/67391-BZ220-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/67391-BZ220-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "82715BZR3000SPR",
+  "part_no": "82715-BZR30",
+  "dock": "8N",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "5175",
+  "label_pattern": "82715-BZR30",
+  "qty_per_box": 60,
+  "box_type": "FB-112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-BZR30-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/82715-BZR30-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/82715-BZR30-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-BZR30-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "82715BZQ8000SPR",
+  "part_no": "82715-BZQ80",
+  "dock": "8N",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZQ80",
+  "qty_per_box": 120,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-BZQ80-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/82715-BZQ80-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "KARTON",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/82715-BZQ80-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-BZQ80-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "82715BZR2000SPR",
+  "part_no": "82715-BZR20",
+  "dock": "8N",
+  "part_name": "BRACKET, WIRING HARNESS CLAMP",
+  "unique_no": "-",
+  "label_pattern": "82715-BZR20",
+  "qty_per_box": 400,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/82715-BZR20-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/82715-BZR20-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "KARTON",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/82715-BZR20-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/82715-BZR20-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "895890K04000SPR",
+  "part_no": "89589-0K040",
+  "dock": "8N",
+  "part_name": "BRACKET, AIR INJECTION CONTROL",
+  "unique_no": "-",
+  "label_pattern": "89589-0K040",
+  "qty_per_box": 80,
+  "box_type": "FB-112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89589-0K040-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/89589-0K040-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/89589-0K040-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89589-0K040-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "55132BZ09000",
+  "part_no": "55132-BZ090",
+  "dock": "7Z",
+  "part_name": "REINFORCEMENT, DASH PANEL, NO.2",
+  "unique_no": "3457",
+  "label_pattern": "55132-BZ090",
+  "qty_per_box": 50,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/53751-BZ190-7Z-A.jpg",
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "BAG ZERUST",
+    "qty": 1,
+    "image": "tmmin/53751-BZ190-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "6464",
+    "qty": 1,
+    "image": "tmmin/53751-BZ190-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/53751-BZ190-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "53751BZ19000",
+  "part_no": "53751-BZ190",
+  "dock": "7Z",
+  "part_name": "BRACKET, CHARCOAL CANISTER MOUNTING",
+  "unique_no": "3454",
+  "label_pattern": "53751-BZ190",
+  "qty_per_box": 200,
+  "box_type": "6464",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/55132-BZ090-7Z-A.jpg",
+  "is_active": false,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "BAG ZERUST",
+    "qty": 1,
+    "image": "tmmin/55132-BZ090-7Z-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "6464",
+    "qty": 1,
+    "image": "tmmin/55132-BZ090-7Z-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55132-BZ090-7Z-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57468KK02000SPR",
+  "part_no": "57468-KK020",
+  "dock": "1N",
+  "part_name": "BRACKET FR SEAT OUTSIDE RH",
+  "unique_no": "5661",
+  "label_pattern": "57468-KK020",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0097",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/57468-KK020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/57468-KK020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/57468-KK020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57468-KK020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "57469KK02000SPR",
+  "part_no": "57469-KK020",
+  "dock": "1N",
+  "part_name": "BRACKET FR SEAT OUTSIDE LH",
+  "unique_no": "5662",
+  "label_pattern": "57469-KK020",
+  "qty_per_box": 40,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0097",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/57469-KK020-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/57469-KK020-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "AA-5406",
+    "qty": 1,
+    "image": "tmmin/57469-KK020-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/57469-KK020-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "865910D15000SPR",
+  "part_no": "86591-0D150",
+  "dock": "1N",
+  "part_name": "REINFORCEMENT, ROOF SIDE INNER RR",
+  "unique_no": "5670",
+  "label_pattern": "86591-0D150",
+  "qty_per_box": 100,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/86591-0D150-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/86591-0D150-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK SHEET",
+    "packing_type": "5G1",
+    "qty": 1,
+    "image": "tmmin/86591-0D150-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/86591-0D150-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K2600012",
+  "part_no": "89668-0K260",
+  "dock": "1L",
+  "part_name": "BRACKET, CHARCOAL CANISTER MOUNTING",
+  "unique_no": null,
+  "label_pattern": "89668-0K260",
+  "qty_per_box": 10,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K260-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "011",
+    "qty": 1,
+    "image": "tmmin/89668-0K260-1L-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK BAG",
+    "packing_type": "3I",
+    "qty": 1,
+    "image": "tmmin/89668-0K260-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K260-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896680K3100012",
+  "part_no": "89668-0K310",
+  "dock": "1L",
+  "part_name": "BRACKET FR SEAT OUTSIDE RH",
+  "unique_no": "7953",
+  "label_pattern": "89668-0K310",
+  "qty_per_box": 10,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0097",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89668-0K310-1L-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "011",
+    "qty": 1,
+    "image": "tmmin/89668-0K310-1L-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK BAG",
+    "packing_type": "3I",
+    "qty": 1,
+    "image": "tmmin/89668-0K310-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89668-0K310-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "896670K3100012",
+  "part_no": "89667-0K310",
+  "dock": "1L",
+  "part_name": "BRACKET FR SEAT OUTSIDE LH",
+  "unique_no": "7950",
+  "label_pattern": "89667-0K310",
+  "qty_per_box": 10,
+  "box_type": "011",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "W0097",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89667-0K310-1L-A.JPG",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON",
+    "packing_type": "011",
+    "qty": 1,
+    "image": "tmmin/89667-0K310-1L-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK SHEET",
+    "packing_type": "5G2",
+    "qty": 1,
+    "image": "tmmin/89667-0K310-1L-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89667-0K310-1L-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T001000SPR",
+  "part_no": "90460-T0010",
+  "dock": "8N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "3162",
+  "label_pattern": "90460-T0010",
+  "qty_per_box": 100,
+  "box_type": "112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0262",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0010-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "112",
+    "qty": 1,
+    "image": "tmmin/90460-T0010-1N-B.JPG"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/90460-T0010-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0010-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "90460T000400SPR",
+  "part_no": "90460-T0004",
+  "dock": "8N",
+  "part_name": "CLAMP  HOSE",
+  "unique_no": "1526",
+  "label_pattern": "90460-T0004",
+  "qty_per_box": 100,
+  "box_type": "111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": "J0258",
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/90460-T0004-1N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARDUS",
+    "packing_type": "111",
+    "qty": 1,
+    "image": "tmmin/90460-T0004-1N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK",
+    "packing_type": "5G-2",
+    "qty": 1,
+    "image": "tmmin/90460-T0004-1N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/90460-T0004-1N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "77350BZ24000SPR",
+  "part_no": "77350-BZ240",
+  "dock": "8N",
+  "part_name": "LID ASSY, FUEL FILLER OPENING",
+  "unique_no": "5854",
+  "label_pattern": "77350-BZ240",
+  "qty_per_box": 10,
+  "box_type": "113",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/77350-BZ240-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "KARTON KUMISIKIRI",
+    "packing_type": "113",
+    "qty": 1,
+    "image": "tmmin/77350-BZ240-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "PLASTIK BOSELON",
+    "packing_type": "103",
+    "qty": 1,
+    "image": "tmmin/77350-BZ240-2N-C.jpeg"
+   },
+   {
+    "sequence": 3,
+    "material": "BUBLE SHEET",
+    "packing_type": null,
+    "qty": 5,
+    "image": "tmmin/77350-BZ240-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "55155BZ06000SPR",
+  "part_no": "55155-BZ060",
+  "dock": "8N",
+  "part_name": "BRACKET, ACCELATOR PEDAL",
+  "unique_no": "5578",
+  "label_pattern": "55155-BZ060",
+  "qty_per_box": 50,
+  "box_type": "FB-112",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/55155-BZ060-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/55155-BZ060-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "FB-112",
+    "qty": 1,
+    "image": "tmmin/55155-BZ060-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/55155-BZ060-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "16575BZ09000SPR",
+  "part_no": "16575-BZ090",
+  "dock": "7N",
+  "part_name": "BRACKET, WATER HOSE CLAMP",
+  "unique_no": "-",
+  "label_pattern": "16575-BZ090",
+  "qty_per_box": 120,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/16575-BZ090-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/16575-BZ090-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/16575-BZ090-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/16575-BZ090-2N-D.jpg"
+   }
+  ]
+ },
+ {
+  "kanban_code": "89439BZ21000SPR",
+  "part_no": "89439-BZ210",
+  "dock": "7N",
+  "part_name": "BRACKET, SENSOR",
+  "unique_no": "-",
+  "label_pattern": "89439-BZ210",
+  "qty_per_box": 100,
+  "box_type": "SN-111",
+  "customer": "PT TMMIN",
+  "cycle_time_seconds": 0,
+  "unique_step": null,
+  "special_packing_qty": null,
+  "special_packing_type": null,
+  "anti_rust_oil": null,
+  "tag_count": 0,
+  "illustration": "tmmin/89439-BZ210-2N-A.jpg",
+  "is_active": true,
+  "keypoints": [
+   {
+    "sequence": 1,
+    "material": "PLASTIK",
+    "packing_type": "5G-1",
+    "qty": 1,
+    "image": "tmmin/89439-BZ210-2N-B.jpg"
+   },
+   {
+    "sequence": 2,
+    "material": "BOX",
+    "packing_type": "SN-111",
+    "qty": 1,
+    "image": "tmmin/89439-BZ210-2N-C.jpg"
+   },
+   {
+    "sequence": 3,
+    "material": null,
+    "packing_type": null,
+    "qty": null,
+    "image": "tmmin/89439-BZ210-2N-D.jpg"
+   }
+  ]
+ }
+]
