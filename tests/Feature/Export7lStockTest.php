@@ -77,17 +77,61 @@ class Export7lStockTest extends TestCase
         $this->postJson(route('packing.special-tag', $log))->assertStatus(422);
         $this->assertSame(['bags' => 3, 'qty' => 30], StockMovement::balanceFor($this->part));
 
-        $this->get(route('label.special', [$log, 3]).'?print=0')->assertOk()->assertSee('STOK 7L 3/3');
+        $this->get(route('label.special', [$log, 3]).'?print=0')->assertOk()->assertSee('Tag 3/3 51035-KK010')->assertSee('INPECTION DATE');
         $this->get(route('label.main', $log).'?print=0')->assertNotFound();
     }
 
     public function test_same_internal_label_cannot_become_stock_twice(): void
     {
-        $this->scan();
+        $log = $this->scan();
+        foreach ([1, 2, 3] as $tag) {
+            $this->postJson(route('packing.special-tag', $log))->assertOk();
+        }
 
         $this->postJson(route('packing.scan'), ['line' => 'export7l', 'label' => self::LABEL])
             ->assertJsonPath('log.status', 'duplicate')
-            ->assertJsonPath('log.special_tag_url', null);
+            ->assertJsonPath('log.special_tag_url', null)
+            ->assertJsonPath('message', fn (string $message): bool => str_contains($message, 'LABEL INTERNAL SUDAH DISCAN'));
+    }
+
+    public function test_rescanning_label_with_incomplete_special_labels_resumes_printing_the_rest(): void
+    {
+        $log = $this->scan();
+        $this->postJson(route('packing.special-tag', $log))->assertOk();
+
+        $this->postJson(route('packing.scan'), ['line' => 'export7l', 'label' => self::LABEL])
+            ->assertOk()
+            ->assertJsonPath('resumed', true)
+            ->assertJsonPath('log.id', $log->id)
+            ->assertJsonPath('log.status', 'ok')
+            ->assertJsonPath('log.special_tags_printed', 1);
+
+        $this->assertSame(1, PackingLog::count());
+        $this->postJson(route('packing.special-tag', $log))->assertJsonPath('tag_no', 2);
+    }
+
+    public function test_another_operator_can_finish_incomplete_special_labels(): void
+    {
+        $log = $this->scan();
+        $this->postJson(route('packing.special-tag', $log))->assertOk();
+
+        $this->actingAs(User::factory()->create())
+            ->postJson(route('packing.scan'), ['line' => 'export7l', 'label' => self::LABEL])
+            ->assertJsonPath('resumed', true);
+
+        $this->postJson(route('packing.special-tag', $log))->assertJsonPath('tag_no', 2);
+        $this->get(route('label.special', [$log, 2]).'?print=0')->assertOk();
+    }
+
+    public function test_special_label_shows_rack_address(): void
+    {
+        $this->part->update(['rack_address' => 'RAK-B-03']);
+        $log = $this->scan();
+
+        $this->get(route('label.special', [$log, 1]).'?print=0')
+            ->assertOk()
+            ->assertSee('Address :')
+            ->assertSee('RAK-B-03');
     }
 
     public function test_only_parts_with_dock_7l_are_accepted(): void

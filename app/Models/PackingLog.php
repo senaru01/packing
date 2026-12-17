@@ -11,12 +11,17 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 #[Fillable([
-    'user_id', 'part_id', 'line', 'status', 'ekanban_raw', 'ekanban_hash', 'label_raw', 'module_no',
+    'user_id', 'part_id', 'line', 'status', 'ekanban_raw', 'ekanban_hash', 'label_raw', 'label_hash', 'module_no',
     'ekanban_part_no', 'label_part_no', 'qty', 'casemark', 'special_tags_printed', 'print_count',
     'first_printed_at', 'printed_at', 'unlocked_by', 'unlocked_at', 'unlock_note',
 ])]
 class PackingLog extends Model
 {
+    /**
+     * True bila scan ini melanjutkan log lama yang label special-nya belum lengkap (bukan baris baru).
+     */
+    public bool $resumed = false;
+
     /**
      * @return BelongsTo<User, $this>
      */

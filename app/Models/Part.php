@@ -55,6 +55,26 @@ class Part extends Model
     }
 
     /**
+     * Nomor "Unique" di label. Part ADM tidak punya unique customer ("-"), jadi memakai kode unique STEP.
+     */
+    public function labelUniqueNo(): string
+    {
+        $uniqueNo = trim((string) $this->unique_no);
+
+        return $uniqueNo !== '' && $uniqueNo !== '-' ? $uniqueNo : ($this->unique_step ?: '-');
+    }
+
+    /**
+     * Kode customer pendek di bawah nama customer pada label: dock TMMIN (mis. 8N) / kode ADM (mis. 00-KZ).
+     */
+    public function labelCustomerCode(): string
+    {
+        $code = $this->line === PackingLine::Adm ? trim((string) $this->adm_code, '-') : (string) $this->dock;
+
+        return $code !== '' ? $code : '-';
+    }
+
+    /**
      * Logika special packing TMMIN CEVD: qty kanban dipecah per plastik / per wire,
      * jumlah label special = qty ÷ qty special (dibulatkan ke atas, kantong terakhir berisi sisa).
      * Contoh qty 100, special 10 per plastik → 10 label special, lalu label box.

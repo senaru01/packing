@@ -42,7 +42,7 @@ class TmminPackingTest extends TestCase
     {
         foreach ([1, 2] as $box) {
             $this->actingAs($this->operator)
-                ->postJson(route('packing.scan'), ['line' => 'tmmin', 'ekanban' => self::KANBAN, 'label' => self::LABEL_OK])
+                ->postJson(route('packing.scan'), ['line' => 'tmmin', 'ekanban' => self::KANBAN, 'label' => self::LABEL_OK.$box])
                 ->assertOk()
                 ->assertJsonPath('log.status', 'ok')
                 ->assertJsonPath('log.line', 'tmmin')
@@ -100,8 +100,8 @@ class TmminPackingTest extends TestCase
 
         $this->get(route('label.special', [$log, 2]).'?print=0')
             ->assertOk()
-            ->assertSee('KANTONG 2/4')
-            ->assertSee(self::KANBAN)
+            ->assertSee('Tag 2/4')
+            ->assertSee('Perplastik')
             ->assertSee('data:image/svg+xml', false);
 
         $this->assertStringContainsString('#2/4#10#', $log->fresh()->specialTagQrContent(2));
@@ -111,7 +111,9 @@ class TmminPackingTest extends TestCase
 
         $this->get(route('label.main', $log).'?print=0')
             ->assertOk()
-            ->assertSee('TMMIN PBOD')
+            ->assertSee('SPR STEP TMMIN CEVD Ver.6.0')
+            ->assertSee('Part Nomor')
+            ->assertSee('89668-0K200')
             ->assertSee('Ahmad Fatah');
         $this->assertSame(self::KANBAN, $log->mainQrContent());
     }

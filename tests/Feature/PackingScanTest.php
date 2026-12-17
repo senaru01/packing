@@ -49,7 +49,11 @@ class PackingScanTest extends TestCase
         $this->get($response->json('log.label_url'))
             ->assertOk()
             ->assertSee('Ahmad Fatah')
-            ->assertSee('66130-BZ010-00-KZ');
+            ->assertSee('Module No')
+            ->assertSee('M13-STE-10101')
+            ->assertSee('66130-BZ010')
+            ->assertSee('Checked:')
+            ->assertSee('SPR ADM EXPORT Ver.2.0');
 
         $this->assertSame(1, $log->fresh()->print_count);
     }
@@ -100,6 +104,18 @@ class PackingScanTest extends TestCase
         $this->postJson(route('packing.scan'), ['ekanban' => strtolower(self::EKANBAN), 'label' => self::LABEL_OK])
             ->assertJsonPath('log.status', ScanStatus::Duplicate->value)
             ->assertJsonPath('log.label_url', null);
+    }
+
+    public function test_same_internal_label_cannot_be_scanned_twice_even_with_another_ekanban(): void
+    {
+        $this->actingAs($this->operator);
+        $this->postJson(route('packing.scan'), ['ekanban' => self::EKANBAN, 'label' => self::LABEL_OK])->assertJsonPath('log.status', 'ok');
+
+        $this->postJson(route('packing.scan'), ['ekanban' => str_replace('#001-001#', '#002-001#', self::EKANBAN), 'label' => self::LABEL_OK])
+            ->assertJsonPath('log.status', ScanStatus::Duplicate->value)
+            ->assertJsonPath('locked', false)
+            ->assertJsonPath('log.label_url', null)
+            ->assertJsonPath('message', fn (string $message): bool => str_contains($message, 'LABEL INTERNAL SUDAH DISCAN'));
     }
 
     public function test_label_pattern_supports_wildcards(): void

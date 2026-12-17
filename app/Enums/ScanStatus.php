@@ -15,7 +15,7 @@ enum ScanStatus: string
             self::Ok => 'OK',
             self::Mismatch => 'E-Kanban & Label Berbeda',
             self::Unregistered => 'Part Belum Terdaftar',
-            self::Duplicate => 'E-Kanban Sudah Pernah Discan',
+            self::Duplicate => 'Scan Ganda (Kanban / Label Internal)',
         };
     }
 

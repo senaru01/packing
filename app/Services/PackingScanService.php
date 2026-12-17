@@ -33,8 +33,20 @@ class PackingScanService
         $part = $ekanban['part'];
         // Export 7L tanpa kanban: hash label internal dipakai untuk cek label yang sudah pernah dijadikan stok.
         $ekanbanHash = hash('sha256', $line === PackingLine::Export7l ? $labelRaw : $ekanbanRaw);
+        $labelHash = hash('sha256', $labelRaw);
 
         $status = $this->determineStatus($line, $part, $ekanban['part_no'], $labelPartNo, $ekanbanHash);
+
+        // Label internal hanya boleh discan 1x. Kecuali label special box itu belum lengkap: scan ulang = lanjut cetak sisanya.
+        if (in_array($status, [ScanStatus::Ok, ScanStatus::Duplicate], true) && $previous = $this->firstLabelScan($labelHash)) {
+            if ($previous->line === $line && $previous->specialTagsRemaining() > 0) {
+                $previous->resumed = true;
+
+                return $previous;
+            }
+
+            $status = ScanStatus::Duplicate;
+        }
 
         return PackingLog::create([
             'user_id' => $user->id,
@@ -44,6 +56,7 @@ class PackingScanService
             'ekanban_raw' => $ekanbanRaw,
             'ekanban_hash' => $ekanbanHash,
             'label_raw' => $labelRaw,
+            'label_hash' => $labelHash,
             'module_no' => $ekanban['module_no'],
             'ekanban_part_no' => $ekanban['part_no'],
             'label_part_no' => $labelPartNo,
@@ -175,9 +188,9 @@ class PackingScanService
             return ScanStatus::Unregistered;
         }
 
-        // Export 7L: label internal yang sudah pernah dijadikan stok tidak boleh dihitung lagi.
+        // Export 7L tanpa kanban: label yang sudah pernah dijadikan stok ditolak lewat cek label internal di scan().
         if ($line === PackingLine::Export7l) {
-            return $this->alreadyScanned($line, $ekanbanHash) ? ScanStatus::Duplicate : ScanStatus::Ok;
+            return ScanStatus::Ok;
         }
 
         $labelMatches = $part
@@ -197,6 +210,20 @@ class PackingScanService
         }
 
         return $this->alreadyScanned($line, $ekanbanHash) ? ScanStatus::Duplicate : ScanStatus::Ok;
+    }
+
+    /**
+     * Scan OK pertama untuk QR label internal ini (semua line).
+     */
+    public function firstLabelScan(string $labelHash, ?int $beforeId = null): ?PackingLog
+    {
+        return PackingLog::query()
+            ->with('part', 'user')
+            ->ok()
+            ->where('label_hash', $labelHash)
+            ->when($beforeId, fn ($query) => $query->where('id', '<', $beforeId))
+            ->oldest('id')
+            ->first();
     }
 
     private function alreadyScanned(PackingLine $line, string $hash): bool

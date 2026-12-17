@@ -359,6 +359,11 @@ if (app) {
             render(data.log, data.message);
             state = 'result';
 
+            // Label internal yang sama discan ulang karena label special-nya belum lengkap: lanjut cetak sisanya.
+            if (data.resumed) {
+                setBanner('ok', 'LANJUT LABEL SPECIAL', data.message);
+            }
+
             if (data.log.status === 'ok') {
                 play('ok');
                 field('today').textContent = data.today_count;

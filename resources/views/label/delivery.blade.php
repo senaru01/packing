@@ -11,7 +11,7 @@
         .kid-label { font-family: 'Consolas', monospace; font-size: 5.5pt; word-break: break-all; line-height: 1.15; }
         .head .tag { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     </style>
-    <div class="label">
+    <div class="label legacy">
         <div class="head">
             <span>{{ config('packing.company') }}</span>
             <span class="tag">DELIVERY 7L · OK</span>

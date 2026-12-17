@@ -60,6 +60,7 @@ class PackingController extends Controller
 
         return response()->json([
             'locked' => $log->isLocked(),
+            'resumed' => $log->resumed,
             'message' => $this->message($log),
             'log' => $this->present($log),
             'today_count' => $this->todayCount($user, $request->line()),
@@ -100,7 +101,8 @@ class PackingController extends Controller
      */
     public function specialTag(Request $request, PackingLog $log): JsonResponse
     {
-        abort_unless($log->user_id === $request->user()->id && $log->status === ScanStatus::Ok, 403);
+        // Operator lain boleh melanjutkan label special yang belum lengkap (scan ulang label internal yang sama).
+        abort_unless($log->status === ScanStatus::Ok && ($log->user_id === $request->user()->id || $log->specialTagsRemaining() > 0), 403);
         $log->load('part');
         abort_unless($log->usesSpecialTags(), 422, 'Part ini tidak memiliki packing spesial.');
 
@@ -147,6 +149,15 @@ class PackingController extends Controller
 
     private function message(PackingLog $log): string
     {
+        if ($log->resumed) {
+            return "Label ini sudah discan {$log->created_at->format('d M Y H:i')} oleh {$log->user->name}, label special baru {$log->special_tags_printed}/{$log->specialTagTotal()}. Lanjutkan cetak sisa {$log->specialTagsRemaining()} label special.";
+        }
+
+        if ($log->status === ScanStatus::Duplicate && $first = $this->scanner->firstLabelScan((string) $log->label_hash, $log->id)) {
+            return "LABEL INTERNAL SUDAH DISCAN {$first->created_at->format('d M Y H:i')} oleh {$first->user->name} ({$first->line->label()}). Satu label hanya boleh discan 1x"
+                .($first->line->buildsStock() ? ' — sudah menjadi stok 7L.' : '. Gunakan menu Report untuk cetak ulang.');
+        }
+
         return match ($log->status) {
             ScanStatus::Ok => 'OK — Part sesuai, ikuti keypoint packing.',
             ScanStatus::Mismatch => "E-KANBAN ({$log->ekanban_part_no}) DAN LABEL ({$log->label_part_no}) BERBEDA! Cek kembali kesesuaian barang.",

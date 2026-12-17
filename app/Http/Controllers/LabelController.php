@@ -33,7 +33,7 @@ class LabelController extends Controller
             LabelPrint::recordPacking($request->user(), $log, LabelType::Box);
         }
 
-        return view($log->line === PackingLine::Tmmin ? 'label.tmmin-main' : 'label.main', [
+        return view($log->line === PackingLine::Adm ? 'label.adm' : 'label.main', [
             'log' => $log,
             'qr' => $this->qr($log->mainQrContent()),
             'autoPrint' => $autoPrint,
@@ -66,10 +66,11 @@ class LabelController extends Controller
 
     /**
      * Operator hanya bisa cetak label hasil scan sendiri; Admin / Super Admin boleh cetak ulang dari Report.
+     * Label special boleh dicetak operator lain yang melanjutkan box yang label special-nya belum lengkap.
      */
     private function authorizePrint(Request $request, PackingLog $log): void
     {
-        abort_unless($log->user_id === $request->user()->id || Gate::allows('view-report'), 403);
+        abort_unless($log->user_id === $request->user()->id || Gate::allows('view-report') || $log->usesSpecialTags(), 403);
     }
 
     private function qr(string $data): string
