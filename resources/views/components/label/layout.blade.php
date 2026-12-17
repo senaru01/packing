@@ -1,14 +1,20 @@
-@props(['title', 'autoPrint' => true, 'length' => 109])
+@props(['title', 'autoPrint' => true, 'length' => 109, 'across' => false])
 
 {{--
     Kertas roll 80mm (printer thermal autocut). Label didesain mendatar: tinggi 80mm, panjang $length mm.
-    Saat cetak, label diputar -90° supaya sisi 80mm = lebar kertas dan panjangnya searah keluarnya kertas.
+    - Label box (default): diputar -90° saat cetak, sisi 80mm = lebar kertas, panjangnya searah keluarnya kertas.
+    - Label special ($across = true): TIDAK diputar, panjang desainnya = lebar kertas, jadi seluruh label diperkecil
+      proporsional (139×80 → 80×46mm), sama skalanya dengan gambar format yang disepakati.
     Lebar kertas lain (mis. area cetak 72mm) = seluruh label diskalakan proporsional.
 --}}
 @php($paper = (float) config('packing.label.paper_width'))
-@php($scale = $paper / 80)
-@php($rotate = (bool) config('packing.label.rotate'))
+@php($rotate = ! $across && (bool) config('packing.label.rotate'))
+@php($scale = $across ? $paper / $length : $paper / 80)
 @php($pageLength = round($length * $scale, 2))
+@php($labelHeight = round(80 * $scale, 2))
+{{-- Halaman yang lebih lebar daripada tingginya dianggap landscape oleh browser & driver lalu diputar lagi,
+     jadi panjang halaman label special minimal selebar kertas; sisa kosong di bawah label. --}}
+@php($acrossPageLength = round(max($labelHeight, $paper + 0.5), 2))
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -16,7 +22,7 @@
     <title>{{ $title }}</title>
     @fonts
     <style>
-        @page { size: {{ $rotate ? "{$paper}mm {$pageLength}mm" : "{$pageLength}mm {$paper}mm" }}; margin: 0; }
+        @page { size: {{ $across ? "{$paper}mm {$acrossPageLength}mm" : ($rotate ? "{$paper}mm {$pageLength}mm" : "{$pageLength}mm {$paper}mm") }}; margin: 0; }
         * { box-sizing: border-box; }
         html, body { margin: 0; padding: 0; background: #fff; color: #000; font-family: "Segoe UI", "Open Sans", Arial, Helvetica, sans-serif; }
         .sheet { position: relative; overflow: hidden; }
@@ -53,7 +59,10 @@
         }
 
         @media print {
-            @if ($rotate)
+            @if ($across)
+                .sheet { width: {{ $paper }}mm; height: {{ $labelHeight }}mm; }
+                .label { transform: scale({{ $scale }}); }
+            @elseif ($rotate)
                 .sheet { width: {{ $paper }}mm; height: {{ $pageLength }}mm; }
                 .label { transform: translateY({{ $pageLength }}mm) rotate(-90deg) scale({{ $scale }}); }
             @else

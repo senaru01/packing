@@ -1,8 +1,8 @@
 {{-- Label special (per kantong / per wire / stok 7L) — format yang sudah disepakati dengan customer. QR unik per kantong.
-     Kertas roll 80mm: sisi 80mm = lebar kertas, panjang 139mm (proporsional), dicetak diputar.
+     Kertas roll 80mm: lebar label = lebar kertas 80mm, tinggi ±46mm (proporsional), tidak diputar.
      Address = alamat rak, supaya setelah jadi stok gampang ditaruh di rak. --}}
 @php($part = $log->part)
-<x-label.layout :title="'Tag '.$tag.'/'.$tagTotal.' '.$part->part_no" :auto-print="$autoPrint" :length="139">
+<x-label.layout :title="'Tag '.$tag.'/'.$tagTotal.' '.$part->part_no" :auto-print="$autoPrint" :length="139" :across="true">
     <style>
         .spc { grid-template-columns: 46.2mm 47mm 1fr; grid-template-rows: 10.9mm 6.1mm 14.7mm 5.1mm 5.8mm 1fr;
             grid-template-areas:
